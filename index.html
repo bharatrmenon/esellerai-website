@@ -1,0 +1,792 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>esellerai | Full-Service Amazon Growth Agency for Niche Brands</title>
+  
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Plus Jakarta Sans', 'sans-serif'],
+          },
+          colors: {
+            brand: {
+              navy: '#0B192C',
+              navyLight: '#1A2F4C',
+              blue: '#2563EB',
+              blueLight: '#DBEAFE',
+              accent: '#F59E0B',
+              accentHover: '#D97706',
+              gray: '#F8FAFC',
+              border: '#E2E8F0',
+            }
+          },
+          boxShadow: {
+            'corporate': '0 4px 20px -2px rgba(11, 25, 44, 0.08)',
+            'corporate-lg': '0 12px 30px -5px rgba(11, 25, 44, 0.12)',
+          },
+          keyframes: {
+            float: {
+              '0%, 100%': { transform: 'translateY(0)' },
+              '50%': { transform: 'translateY(-8px)' },
+            }
+          },
+          animation: {
+            'float-slow': 'float 4s ease-in-out infinite',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      background-color: #FFFFFF;
+      color: #334155;
+      -webkit-font-smoothing: antialiased;
+    }
+    
+    /* Mega Menu Hover Logic */
+    .group:hover .mega-menu {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+    .mega-menu {
+      transition: all 0.2s ease-out;
+      transform: translateY(10px);
+    }
+
+    /* Subtle background pattern for specific sections */
+    .bg-dot-pattern {
+      background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
+      background-size: 24px 24px;
+    }
+  </style>
+</head>
+<body id="top" class="relative selection:bg-brand-blue selection:text-white">
+
+  <!-- Utility Top Bar -->
+  <div class="bg-brand-navy text-white text-xs font-medium py-2 px-6 hidden lg:block">
+    <div class="max-w-7xl mx-auto flex justify-between items-center">
+      <div class="flex items-center gap-6">
+        <span class="flex items-center gap-2"><i data-lucide="award" class="w-4 h-4 text-brand-accent"></i> Amazon Ads Advanced Partner</span>
+        <span class="flex items-center gap-2"><i data-lucide="shield-check" class="w-4 h-4 text-brand-accent"></i> Verified Amazon SPN Provider</span>
+      </div>
+      <div class="flex items-center gap-6">
+        <a href="mailto:hello@esellerai.com" class="flex items-center gap-2 hover:text-brand-accent transition-colors"><i data-lucide="mail" class="w-3.5 h-3.5"></i> hello@esellerai.com</a>
+        <a href="#contact" class="flex items-center gap-2 hover:text-brand-accent transition-colors"><i data-lucide="phone" class="w-3.5 h-3.5"></i> Book a Consultation</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Navigation -->
+  <header class="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-brand-border shadow-sm transition-all duration-300" id="main-nav">
+    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+      
+      <!-- Brand Logo -->
+      <a href="#top" class="flex items-center gap-3">
+        <div class="relative w-8 h-8 flex items-center justify-center text-brand-navy">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+            <path d="M16 2L2 9L16 16L30 9L16 2Z" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+            <path d="M2 23L16 30L30 23" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M2 16L16 23L30 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle cx="16" cy="9" r="3.5" fill="var(--brand-accent)"/>
+          </svg>
+        </div>
+        <span class="font-display font-extrabold text-2xl tracking-tight text-brand-navy">eseller<span class="text-brand-blue">ai</span></span>
+      </a>
+      
+      <!-- Desktop Menu -->
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-700 h-full">
+        
+        <!-- Services Dropdown (Mega Menu) -->
+        <div class="group h-full flex items-center relative">
+          <button class="flex items-center gap-1.5 hover:text-brand-blue transition-colors h-full">
+            Services <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-hover:rotate-180"></i>
+          </button>
+          
+          <!-- Dropdown Content -->
+          <div class="mega-menu absolute top-full left-1/2 -translate-x-1/2 w-[700px] bg-white border border-brand-border rounded-xl shadow-corporate-lg opacity-0 invisible p-6 grid grid-cols-2 gap-x-8 gap-y-6 before:absolute before:-top-4 before:left-0 before:w-full before:h-4">
+            <div>
+              <div class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">Core Services</div>
+              <ul class="space-y-1">
+                <li>
+                  <a href="#services" class="flex items-start gap-3 p-3 rounded-lg hover:bg-brand-gray transition-colors group/link">
+                    <div class="bg-brand-blueLight text-brand-blue p-2 rounded-md group-hover/link:bg-brand-blue group-hover/link:text-white transition-colors"><i data-lucide="briefcase" class="w-4 h-4"></i></div>
+                    <div>
+                      <div class="font-bold text-brand-navy">Full Account Management</div>
+                      <div class="text-xs text-slate-500 font-normal mt-0.5">End-to-end operational support.</div>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#services" class="flex items-start gap-3 p-3 rounded-lg hover:bg-brand-gray transition-colors group/link">
+                    <div class="bg-brand-blueLight text-brand-blue p-2 rounded-md group-hover/link:bg-brand-blue group-hover/link:text-white transition-colors"><i data-lucide="line-chart" class="w-4 h-4"></i></div>
+                    <div>
+                      <div class="font-bold text-brand-navy">Amazon PPC & Ads</div>
+                      <div class="text-xs text-slate-500 font-normal mt-0.5">Lower ACOS and scale profitability.</div>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            <div>
+              <div class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">Specialized Solutions</div>
+              <ul class="space-y-1">
+                <li>
+                  <a href="#services" class="flex items-start gap-3 p-3 rounded-lg hover:bg-brand-gray transition-colors group/link">
+                    <div class="bg-amber-100 text-amber-600 p-2 rounded-md group-hover/link:bg-amber-500 group-hover/link:text-white transition-colors"><i data-lucide="search-check" class="w-4 h-4"></i></div>
+                    <div>
+                      <div class="font-bold text-brand-navy">Listing Optimization (SEO)</div>
+                      <div class="text-xs text-slate-500 font-normal mt-0.5">AI-driven copywriting and keyword ranking.</div>
+                    </div>
+                  </a>
+                </li>
+                <li>
+                  <a href="#services" class="flex items-start gap-3 p-3 rounded-lg hover:bg-brand-gray transition-colors group/link">
+                    <div class="bg-amber-100 text-amber-600 p-2 rounded-md group-hover/link:bg-amber-500 group-hover/link:text-white transition-colors"><i data-lucide="layout-template" class="w-4 h-4"></i></div>
+                    <div>
+                      <div class="font-bold text-brand-navy">Creative & A+ Content</div>
+                      <div class="text-xs text-slate-500 font-normal mt-0.5">Visual strategy that drives conversions.</div>
+                    </div>
+                  </a>
+                </li>
+              </ul>
+            </div>
+            
+            <!-- Bottom Banner inside Mega Menu -->
+            <div class="col-span-2 mt-2 pt-5 border-t border-brand-border flex items-center justify-between">
+              <div class="flex items-center gap-2 text-sm font-semibold text-brand-navy">
+                <i data-lucide="rocket" class="w-5 h-5 text-brand-accent"></i> Just starting out? Check out our Setup & Launch package.
+              </div>
+              <a href="#contact" class="text-brand-blue font-bold text-sm hover:underline flex items-center gap-1">Book discovery <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Standard Links -->
+        <a href="#results" class="hover:text-brand-blue transition-colors">Results</a>
+        <a href="#pricing" class="hover:text-brand-blue transition-colors">Pricing Structure</a>
+        <a href="#why-us" class="hover:text-brand-blue transition-colors">Why esellerai</a>
+        
+      </nav>
+
+      <!-- CTA -->
+      <div class="hidden lg:flex items-center gap-4">
+        <a href="#contact" class="px-6 py-2.5 text-sm font-bold text-white bg-brand-accent rounded-md hover:bg-brand-accentHover shadow-md transition-all duration-300 transform hover:-translate-y-0.5">
+          Get a Free Audit
+        </a>
+      </div>
+      
+      <!-- Mobile Menu Button -->
+      <button class="lg:hidden text-brand-navy hover:text-brand-blue" id="mobile-menu-btn">
+        <i data-lucide="menu" class="w-6 h-6"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay (Hidden by default) -->
+  <div id="mobile-menu" class="fixed inset-0 bg-white z-40 hidden flex-col pt-24 px-6 overflow-y-auto">
+    <div class="flex flex-col gap-6 text-xl font-display font-bold text-brand-navy">
+      <a href="#services" class="border-b border-brand-border pb-4">Our Services</a>
+      <a href="#results" class="border-b border-brand-border pb-4">Real Results</a>
+      <a href="#pricing" class="border-b border-brand-border pb-4">Pricing Structure</a>
+      <a href="#why-us" class="border-b border-brand-border pb-4">Why esellerai</a>
+      <a href="#contact" class="text-brand-blue mt-4">Book a Free Audit</a>
+    </div>
+  </div>
+
+  <main>
+    <!-- Corporate Hero Section -->
+    <section class="relative pt-20 pb-24 lg:pt-32 lg:pb-32 px-6 overflow-hidden bg-brand-gray">
+      <!-- Decorative background element -->
+      <div class="absolute top-0 right-0 w-1/2 h-full bg-brand-navy rounded-bl-[100px] hidden lg:block"></div>
+      <div class="absolute inset-0 bg-dot-pattern opacity-50 pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          
+          <!-- Hero Text (Left) -->
+          <div class="max-w-2xl">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white border border-brand-border text-brand-blue text-xs font-bold tracking-widest uppercase mb-6 shadow-sm animate-float-slow">
+              <span class="w-2 h-2 rounded-full bg-brand-accent animate-pulse"></span>
+              Precision Amazon Scaling
+            </div>
+            
+            <h1 class="font-display text-5xl lg:text-6xl font-extrabold tracking-tight mb-6 leading-[1.1] text-brand-navy">
+              Scale your Amazon brand. <br />
+              <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-blue to-cyan-500">Without the agency bloat.</span>
+            </h1>
+            
+            <p class="text-lg text-slate-600 mb-10 leading-relaxed font-medium">
+              We provide deep, hands-on account management, PPC restructuring, and SEO execution for niche brands. Combining senior-level human strategy with AI-accelerated workflows.
+            </p>
+            
+            <div class="flex flex-col sm:flex-row gap-4">
+              <a href="#contact" class="px-8 py-4 rounded-md bg-brand-accent text-white font-bold text-center hover:bg-brand-accentHover transition-colors shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+                Book a Discovery Call
+              </a>
+              <a href="#services" class="px-8 py-4 rounded-md bg-white text-brand-navy border border-brand-border font-bold text-center hover:bg-slate-50 transition-colors shadow-sm">
+                View Our Services
+              </a>
+            </div>
+
+            <div class="mt-10 flex items-center gap-4 text-sm font-medium text-slate-500">
+              <div class="flex -space-x-2">
+                <div class="w-8 h-8 rounded-full border-2 border-white bg-slate-200"></div>
+                <div class="w-8 h-8 rounded-full border-2 border-white bg-slate-300"></div>
+                <div class="w-8 h-8 rounded-full border-2 border-white bg-slate-400"></div>
+              </div>
+              <div>Trusted by 50+ scaling brands</div>
+            </div>
+          </div>
+
+          <!-- Hero Graphic (Right) -->
+          <div class="hidden lg:block relative">
+            <div class="bg-white p-8 rounded-2xl shadow-corporate-lg relative z-10 border border-brand-border">
+              <div class="flex justify-between items-center mb-8 border-b border-brand-border pb-4">
+                <div>
+                  <div class="text-xs text-slate-500 font-bold uppercase tracking-wider">Total Sales (YTD)</div>
+                  <div class="text-3xl font-display font-bold text-brand-navy mt-1">$2,450,890.00</div>
+                </div>
+                <div class="bg-green-100 text-green-700 px-3 py-1 rounded-full text-sm font-bold flex items-center gap-1">
+                  <i data-lucide="trending-up" class="w-4 h-4"></i> +42.5%
+                </div>
+              </div>
+              
+              <!-- Mock Chart -->
+              <div class="h-48 w-full flex items-end gap-3 mb-6">
+                <div class="w-full bg-slate-100 rounded-t-md h-[40%] relative group"><div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-brand-navy text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">$45k</div></div>
+                <div class="w-full bg-slate-100 rounded-t-md h-[55%] relative group"><div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-brand-navy text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">$60k</div></div>
+                <div class="w-full bg-brand-blueLight rounded-t-md h-[70%] relative group"><div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-brand-navy text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">$82k</div></div>
+                <div class="w-full bg-brand-blue rounded-t-md h-[95%] relative shadow-[0_0_15px_rgba(37,99,235,0.4)] group"><div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-brand-navy text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">$115k</div></div>
+                <div class="w-full bg-brand-navy rounded-t-md h-[100%] relative shadow-lg group"><div class="absolute -top-8 left-1/2 -translate-x-1/2 bg-brand-navy text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100 transition-opacity">$130k</div></div>
+              </div>
+
+              <div class="flex items-center gap-4 text-sm text-slate-600 bg-slate-50 p-4 rounded-lg border border-slate-100">
+                <i data-lucide="zap" class="w-5 h-5 text-brand-accent"></i>
+                <span class="font-medium">ACOS reduced by 18% within the first 60 days of management.</span>
+              </div>
+            </div>
+
+            <!-- Decorative floating cards -->
+            <div class="absolute -bottom-6 -left-10 bg-white p-4 rounded-xl shadow-corporate border border-brand-border flex items-center gap-4 animate-[float_6s_ease-in-out_infinite]">
+              <div class="bg-amber-100 p-2 rounded-lg text-amber-600"><i data-lucide="target" class="w-6 h-6"></i></div>
+              <div>
+                <div class="text-xs text-slate-500 font-bold">PPC Optimization</div>
+                <div class="font-bold text-brand-navy">Active</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Client Logos (High Authority) -->
+    <section class="py-10 border-b border-brand-border bg-white">
+      <div class="max-w-7xl mx-auto px-6">
+        <p class="text-xs font-bold tracking-widest text-slate-400 uppercase mb-8 text-center">Powering growth for ambitious brands across North America</p>
+        
+        <div class="flex flex-wrap justify-center items-center gap-12 md:gap-24 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+          
+          <!-- Pentagon Safety Equipment SVG Logo -->
+          <div class="flex items-center gap-3 text-brand-navy">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M12 2L22 8.5L18 22H6L2 8.5L12 2Z"/>
+              <path d="M12 22V12"/>
+              <path d="M22 8.5L12 12L2 8.5"/>
+            </svg>
+            <span class="font-display font-extrabold text-xl tracking-tight leading-none">PENTAGON<br><span class="text-[9px] tracking-[0.2em] text-slate-500 font-sans font-bold">SAFETY EQUIPMENT</span></span>
+          </div>
+
+          <!-- NanoHope SVG Logo -->
+          <div class="flex items-center gap-2 text-brand-navy">
+            <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-brand-blue">
+              <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12"/>
+              <path d="M12 2C15.5 2 18 6 18 12C18 18 15.5 22 12 22C8.5 22 6 18 6 12C6 6 8.5 2 12 2Z"/>
+              <circle cx="12" cy="12" r="3" fill="currentColor"/>
+            </svg>
+            <span class="font-sans font-bold text-2xl tracking-tighter">NanoHope</span>
+          </div>
+
+          <!-- Datawize Technologies SVG Logo -->
+          <div class="flex items-center gap-2 text-brand-navy">
+            <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-brand-navy">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
+              <line x1="3" y1="9" x2="21" y2="9"/>
+              <line x1="9" y1="21" x2="9" y2="9"/>
+            </svg>
+            <span class="font-display font-extrabold text-xl">Datawize<span class="text-brand-blue font-normal">Tech</span></span>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Grid (Corporate Structure) -->
+    <section id="services" class="py-24 px-6 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-brand-blue text-sm font-bold tracking-widest uppercase mb-3">Capabilities</h2>
+          <h3 class="font-display text-4xl font-extrabold text-brand-navy mb-6">End-to-end Amazon growth.</h3>
+          <p class="text-slate-600 text-lg">We don't just advise; we execute. Our specialized teams manage the complex, daily operations of your Amazon channel so you can focus on product development.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+          
+          <!-- Service Card 1 -->
+          <div class="bg-white border border-brand-border rounded-2xl p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col h-full group">
+            <div class="w-12 h-12 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+              <i data-lucide="briefcase" class="w-6 h-6"></i>
+            </div>
+            <h4 class="font-display text-xl font-bold text-brand-navy mb-3">Full Account Management</h4>
+            <p class="text-slate-600 mb-6 flex-grow">Complete oversight of your Seller Central. We handle inventory planning, case management, account health, and daily operations.</p>
+            <a href="#contact" class="text-brand-blue font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">Learn more <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+          </div>
+
+          <!-- Service Card 2 -->
+          <div class="bg-white border border-brand-border rounded-2xl p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col h-full group">
+            <div class="w-12 h-12 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+              <i data-lucide="line-chart" class="w-6 h-6"></i>
+            </div>
+            <h4 class="font-display text-xl font-bold text-brand-navy mb-3">Amazon PPC Advertising</h4>
+            <p class="text-slate-600 mb-6 flex-grow">Surgical campaign structures designed to lower wasted spend, decrease ACOS, and aggressively capture market share through Sponsored Ads.</p>
+            <a href="#contact" class="text-brand-blue font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">Learn more <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+          </div>
+
+          <!-- Service Card 3 -->
+          <div class="bg-white border border-brand-border rounded-2xl p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col h-full group">
+            <div class="w-12 h-12 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+              <i data-lucide="search" class="w-6 h-6"></i>
+            </div>
+            <h4 class="font-display text-xl font-bold text-brand-navy mb-3">Listing SEO & Optimization</h4>
+            <p class="text-slate-600 mb-6 flex-grow">Keyword-dense, highly readable copywriting. We utilize AI-enhanced research to uncover backend search terms your competitors are missing.</p>
+            <a href="#contact" class="text-brand-blue font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">Learn more <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+          </div>
+
+          <!-- Service Card 4 -->
+          <div class="bg-white border border-brand-border rounded-2xl p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col h-full group">
+            <div class="w-12 h-12 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+              <i data-lucide="image" class="w-6 h-6"></i>
+            </div>
+            <h4 class="font-display text-xl font-bold text-brand-navy mb-3">Creative & A+ Content</h4>
+            <p class="text-slate-600 mb-6 flex-grow">Conversion-focused visual strategy. We direct graphic design, infographics, and premium A+ modules that elevate your brand perception.</p>
+            <a href="#contact" class="text-brand-blue font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">Learn more <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+          </div>
+
+          <!-- Service Card 5 -->
+          <div class="bg-white border border-brand-border rounded-2xl p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col h-full group">
+            <div class="w-12 h-12 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+              <i data-lucide="rocket" class="w-6 h-6"></i>
+            </div>
+            <h4 class="font-display text-xl font-bold text-brand-navy mb-3">Setup & Launch Strategy</h4>
+            <p class="text-slate-600 mb-6 flex-grow">Getting started correctly is crucial. We handle Brand Registry, catalog architecture, GS1 compliance, and initial product launch momentum.</p>
+            <a href="#contact" class="text-brand-blue font-bold text-sm flex items-center gap-2 group-hover:gap-3 transition-all">Learn more <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+          </div>
+
+          <!-- Feature Highlight Card -->
+          <div class="bg-brand-navy rounded-2xl p-8 shadow-corporate-lg flex flex-col h-full relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-48 h-48 bg-brand-blue/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="w-12 h-12 bg-white/10 rounded-xl flex items-center justify-center text-brand-accent mb-6 relative z-10">
+              <i data-lucide="bot" class="w-6 h-6"></i>
+            </div>
+            <h4 class="font-display text-xl font-bold text-white mb-3 relative z-10">The AI Advantage</h4>
+            <p class="text-slate-300 mb-6 flex-grow relative z-10">We deploy proprietary AI workflows to conduct competitor analysis, keyword clustering, and listing generation 10x faster than traditional agencies, passing the efficiency onto you.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Us (Agency Comparison) -->
+    <section id="why-us" class="py-24 px-6 bg-brand-gray border-y border-brand-border">
+      <div class="max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-16 items-center">
+          
+          <div>
+            <h2 class="text-brand-blue text-sm font-bold tracking-widest uppercase mb-3">The Agency Dilemma</h2>
+            <h3 class="font-display text-4xl font-extrabold text-brand-navy mb-6">Big agencies aren't built for you. We are.</h3>
+            <p class="text-slate-600 text-lg mb-8 leading-relaxed">
+              Large Amazon agencies operate on volume. They lock you into high minimum retainers, assign your account to junior staff, and rely on cookie-cutter strategies. We built esellerai specifically for niche brands that demand senior-level attention.
+            </p>
+            
+            <ul class="space-y-4">
+              <li class="flex items-start gap-3">
+                <div class="bg-white p-1 rounded-full shadow-sm mt-1 border border-brand-border"><i data-lucide="check" class="w-4 h-4 text-brand-blue"></i></div>
+                <div>
+                  <strong class="block text-brand-navy font-bold">Right-Sized Economics</strong>
+                  <span class="text-slate-600 text-sm">No bloated retainers. We charge based on the specific scope of work required for your catalog.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="bg-white p-1 rounded-full shadow-sm mt-1 border border-brand-border"><i data-lucide="check" class="w-4 h-4 text-brand-blue"></i></div>
+                <div>
+                  <strong class="block text-brand-navy font-bold">Senior Execution</strong>
+                  <span class="text-slate-600 text-sm">Your account isn't a training ground. You work directly with experienced Amazon operators.</span>
+                </div>
+              </li>
+              <li class="flex items-start gap-3">
+                <div class="bg-white p-1 rounded-full shadow-sm mt-1 border border-brand-border"><i data-lucide="check" class="w-4 h-4 text-brand-blue"></i></div>
+                <div>
+                  <strong class="block text-brand-navy font-bold">Total Transparency</strong>
+                  <span class="text-slate-600 text-sm">Clear reporting, weekly check-ins, and shared Slack channels. You always know what we are doing.</span>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Comparison Table -->
+          <div class="bg-white rounded-2xl border border-brand-border shadow-corporate overflow-hidden">
+            <div class="grid grid-cols-2 bg-slate-50 border-b border-brand-border">
+              <div class="p-6 text-center font-bold text-slate-500 border-r border-brand-border">Traditional Agencies</div>
+              <div class="p-6 text-center font-bold text-brand-blue bg-brand-blueLight/30">esellerai</div>
+            </div>
+            
+            <div class="grid grid-cols-2 border-b border-brand-border">
+              <div class="p-5 text-center text-sm text-slate-600 border-r border-brand-border flex flex-col items-center gap-2"><i data-lucide="x-circle" class="w-5 h-5 text-red-400"></i> High Minimum Retainers</div>
+              <div class="p-5 text-center text-sm font-semibold text-brand-navy bg-brand-blueLight/10 flex flex-col items-center gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-blue"></i> Accessible, Custom Pricing</div>
+            </div>
+            
+            <div class="grid grid-cols-2 border-b border-brand-border">
+              <div class="p-5 text-center text-sm text-slate-600 border-r border-brand-border flex flex-col items-center gap-2"><i data-lucide="x-circle" class="w-5 h-5 text-red-400"></i> Junior Account Managers</div>
+              <div class="p-5 text-center text-sm font-semibold text-brand-navy bg-brand-blueLight/10 flex flex-col items-center gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-blue"></i> Senior Amazon Operators</div>
+            </div>
+
+            <div class="grid grid-cols-2 border-b border-brand-border">
+              <div class="p-5 text-center text-sm text-slate-600 border-r border-brand-border flex flex-col items-center gap-2"><i data-lucide="x-circle" class="w-5 h-5 text-red-400"></i> 12-Month Lock-ins</div>
+              <div class="p-5 text-center text-sm font-semibold text-brand-navy bg-brand-blueLight/10 flex flex-col items-center gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-blue"></i> Flexible Agreements</div>
+            </div>
+
+            <div class="grid grid-cols-2 border-b border-brand-border">
+              <div class="p-5 text-center text-sm text-slate-600 border-r border-brand-border flex flex-col items-center gap-2"><i data-lucide="x-circle" class="w-5 h-5 text-red-400"></i> One-Size-Fits-All Strategies</div>
+              <div class="p-5 text-center text-sm font-semibold text-brand-navy bg-brand-blueLight/10 flex flex-col items-center gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-blue"></i> Bespoke Roadmaps</div>
+            </div>
+
+            <div class="grid grid-cols-2">
+              <div class="p-5 text-center text-sm text-slate-600 border-r border-brand-border flex flex-col items-center gap-2"><i data-lucide="x-circle" class="w-5 h-5 text-red-400"></i> Slow, Manual Processes</div>
+              <div class="p-5 text-center text-sm font-semibold text-brand-navy bg-brand-blueLight/10 flex flex-col items-center gap-2"><i data-lucide="check-circle-2" class="w-5 h-5 text-brand-blue"></i> AI-Accelerated Execution</div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Real Results Section -->
+    <section id="results" class="py-24 px-6 bg-brand-navy text-white relative overflow-hidden">
+      <div class="absolute top-0 right-0 w-1/3 h-full bg-brand-blue/10 rounded-bl-full pointer-events-none blur-3xl"></div>
+      
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-brand-blueLight text-sm font-bold tracking-widest uppercase mb-3">Case Studies</h2>
+          <h3 class="font-display text-4xl font-extrabold text-white mb-6">We let the numbers speak.</h3>
+          <p class="text-slate-300 text-lg">We partner with brands to drive measurable, scalable growth. Here is a snapshot of what our specialized execution looks like in practice.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+          <!-- Case Study 1 -->
+          <div class="bg-white/5 border border-white/10 p-10 rounded-2xl hover:bg-white/10 transition-colors">
+            <div class="flex justify-between items-start mb-6">
+              <div class="text-brand-accent font-bold tracking-wide uppercase text-sm">Home & Kitchen Brand</div>
+              <i data-lucide="trending-up" class="w-6 h-6 text-brand-accent"></i>
+            </div>
+            <div class="text-4xl font-display font-extrabold text-white mb-4">+124% YoY Sales</div>
+            <p class="text-slate-400 text-base leading-relaxed mb-6">Restructured 40+ legacy PPC campaigns and overhauled A+ content, resulting in a 124% increase in total revenue while simultaneously decreasing ACOS by 14%.</p>
+            <div class="flex gap-2 flex-wrap">
+              <span class="px-3 py-1 bg-white/10 rounded-md text-xs font-medium text-slate-300">PPC Restructure</span>
+              <span class="px-3 py-1 bg-white/10 rounded-md text-xs font-medium text-slate-300">A+ Content</span>
+            </div>
+          </div>
+
+          <!-- Case Study 2 -->
+          <div class="bg-white/5 border border-white/10 p-10 rounded-2xl hover:bg-white/10 transition-colors">
+            <div class="flex justify-between items-start mb-6">
+              <div class="text-brand-blueLight font-bold tracking-wide uppercase text-sm">Industrial Safety Supply</div>
+              <i data-lucide="bar-chart-2" class="w-6 h-6 text-brand-blueLight"></i>
+            </div>
+            <div class="text-4xl font-display font-extrabold text-white mb-4">$85k to $210k /mo</div>
+            <p class="text-slate-400 text-base leading-relaxed mb-6">Full catalog SEO rewrite and strategic inventory forecasting allowed this niche B2B brand to dominate organic search placements within 90 days of launch.</p>
+            <div class="flex gap-2 flex-wrap">
+              <span class="px-3 py-1 bg-white/10 rounded-md text-xs font-medium text-slate-300">Listing SEO</span>
+              <span class="px-3 py-1 bg-white/10 rounded-md text-xs font-medium text-slate-300">Catalog Management</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-24 px-6 bg-white">
+      <div class="max-w-7xl mx-auto">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <h2 class="text-brand-blue text-sm font-bold tracking-widest uppercase mb-3">Pricing Model</h2>
+          <h3 class="font-display text-4xl font-extrabold text-brand-navy mb-6">Built on shared success.</h3>
+          <p class="text-slate-600 text-lg">Every brand is different. We evaluate your catalog's complexity and upside potential to create a customized, hybrid pricing model that aligns our goals with yours.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+          
+          <!-- Fixed Component -->
+          <div class="bg-white border border-brand-border rounded-2xl p-10 shadow-sm relative overflow-hidden">
+            <div class="flex items-center gap-4 mb-6">
+              <div class="w-12 h-12 rounded-lg bg-slate-100 flex items-center justify-center text-slate-600">
+                <i data-lucide="shield-check" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="text-xl font-display font-bold text-brand-navy">Fixed Execution Base</h4>
+                <p class="text-sm text-slate-500 font-medium">To cover the heavy lifting</p>
+              </div>
+            </div>
+            <p class="text-slate-600 mb-8 text-sm leading-relaxed">A lean, manageable monthly fee that covers the actual hands-on operations: daily account checks, case management, standard PPC optimization, and reporting.</p>
+            <ul class="space-y-3 text-sm text-slate-700 font-medium border-t border-brand-border pt-6">
+              <li class="flex items-center gap-3"><i data-lucide="minus" class="w-4 h-4 text-slate-400"></i> Predictable cash flow</li>
+              <li class="flex items-center gap-3"><i data-lucide="minus" class="w-4 h-4 text-slate-400"></i> No bloated retainers</li>
+              <li class="flex items-center gap-3"><i data-lucide="minus" class="w-4 h-4 text-slate-400"></i> Based on catalog size</li>
+            </ul>
+          </div>
+
+          <!-- Performance Component -->
+          <div class="bg-brand-navy rounded-2xl p-10 shadow-corporate-lg relative overflow-hidden text-white border border-brand-navyLight">
+            <div class="absolute top-0 right-0 w-48 h-48 bg-brand-blue/20 rounded-bl-full blur-3xl pointer-events-none"></div>
+            
+            <div class="flex items-center gap-4 mb-6 relative z-10">
+              <div class="w-12 h-12 rounded-lg bg-brand-accent flex items-center justify-center text-brand-navy shadow-[0_0_15px_rgba(245,158,11,0.4)]">
+                <i data-lucide="trending-up" class="w-6 h-6"></i>
+              </div>
+              <div>
+                <h4 class="text-xl font-display font-bold text-white">Performance Incentive</h4>
+                <p class="text-sm text-brand-accent font-medium">Tied directly to growth</p>
+              </div>
+            </div>
+            <p class="text-slate-300 mb-8 text-sm leading-relaxed relative z-10">The remainder of our compensation is performance-based. We take a small percentage of top-line growth or profitability improvements that we directly generate.</p>
+            <ul class="space-y-3 text-sm text-white font-medium border-t border-white/10 pt-6 relative z-10">
+              <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-brand-accent"></i> Total alignment with revenue goals</li>
+              <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-brand-accent"></i> We scale when you scale</li>
+              <li class="flex items-center gap-3"><i data-lucide="check" class="w-4 h-4 text-brand-accent"></i> Evaluated strictly on merit</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Professional Contact Section -->
+    <section id="contact" class="py-24 px-6 bg-brand-navy text-white relative border-t border-brand-navyLight overflow-hidden">
+      <!-- Decorative BG -->
+      <div class="absolute top-0 right-0 w-1/2 h-full bg-brand-blue/5 rounded-bl-full pointer-events-none"></div>
+      
+      <div class="max-w-6xl mx-auto relative z-10">
+        <div class="grid lg:grid-cols-5 gap-12 lg:gap-8 bg-white/5 backdrop-blur-md rounded-3xl border border-white/10 overflow-hidden shadow-2xl">
+          
+          <!-- Left Content -->
+          <div class="lg:col-span-2 p-10 md:p-14 border-b lg:border-b-0 lg:border-r border-white/10 flex flex-col justify-between">
+            <div>
+              <h2 class="font-display text-4xl font-extrabold text-white mb-6">Request an Audit</h2>
+              <p class="text-slate-300 mb-10 text-base leading-relaxed">
+                Provide some basic information about your Amazon presence. We'll conduct a preliminary review and schedule a 30-minute discovery call to discuss actionable insights.
+              </p>
+              
+              <div class="space-y-8">
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center text-brand-accent shrink-0">
+                    <i data-lucide="video" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-white mb-1">Face-to-Face Strategy</div>
+                    <div class="text-sm text-slate-400">All discovery calls are held via Google Meet or Zoom with a senior strategist.</div>
+                  </div>
+                </div>
+                <div class="flex items-start gap-4">
+                  <div class="w-10 h-10 rounded-lg bg-white/10 flex items-center justify-center text-brand-accent shrink-0">
+                    <i data-lucide="file-search" class="w-5 h-5"></i>
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-white mb-1">No Obligation</div>
+                    <div class="text-sm text-slate-400">If we aren't the right fit, we will tell you and point you toward a better solution.</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="mt-12">
+              <div class="text-sm text-slate-400 mb-2 font-medium">Direct Inquiries:</div>
+              <a href="mailto:hello@esellerai.com" class="text-lg text-white font-bold hover:text-brand-accent transition-colors flex items-center gap-2">
+                <i data-lucide="mail" class="w-5 h-5"></i> hello@esellerai.com
+              </a>
+            </div>
+          </div>
+
+          <!-- Right Form Container -->
+          <div class="lg:col-span-3 p-10 md:p-14 bg-white text-slate-800">
+            <h3 class="text-2xl font-display font-bold text-brand-navy mb-8">Tell us about your brand</h3>
+            <form action="mailto:hello@esellerai.com" method="POST" enctype="text/plain" class="space-y-6">
+              <div class="grid md:grid-cols-2 gap-6">
+                <div>
+                  <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">First Name *</label>
+                  <input type="text" placeholder="John" class="w-full bg-white border border-slate-300 rounded-md px-4 py-3 text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all" required>
+                </div>
+                <div>
+                  <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Last Name *</label>
+                  <input type="text" placeholder="Doe" class="w-full bg-white border border-slate-300 rounded-md px-4 py-3 text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all" required>
+                </div>
+              </div>
+              
+              <div>
+                <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Work Email *</label>
+                <input type="email" placeholder="john@yourbrand.com" class="w-full bg-white border border-slate-300 rounded-md px-4 py-3 text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all" required>
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">Amazon Storefront or Website URL</label>
+                <input type="url" placeholder="https://amazon.com/yourbrand" class="w-full bg-white border border-slate-300 rounded-md px-4 py-3 text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all">
+              </div>
+
+              <div>
+                <label class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-2">What is your primary challenge? *</label>
+                <textarea rows="4" placeholder="e.g., Launching a new product line, fixing high ACOS, or seeking full account management..." class="w-full bg-white border border-slate-300 rounded-md px-4 py-3 text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all resize-none" required></textarea>
+              </div>
+
+              <button type="submit" class="w-full py-4 mt-2 rounded-md bg-brand-blue text-white font-bold text-lg hover:bg-blue-700 transition-all duration-300 flex items-center justify-center gap-2 shadow-md hover:shadow-lg">
+                Submit Request <i data-lucide="arrow-right" class="w-5 h-5"></i>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Deep Corporate Footer -->
+  <footer class="bg-brand-navy pt-20 pb-10 px-6 border-t border-white/10 text-slate-300">
+    <div class="max-w-7xl mx-auto">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-12 mb-16">
+        
+        <!-- Brand Col -->
+        <div class="lg:col-span-2">
+          <div class="flex items-center gap-3 mb-6 text-white">
+            <svg viewBox="0 0 32 32" fill="none" class="w-8 h-8 text-brand-blue">
+              <path d="M16 2L2 9L16 16L30 9L16 2Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
+              <path d="M2 23L16 30L30 23" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M2 16L16 23L30 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="16" cy="9" r="3.5" fill="var(--brand-accent)"/>
+            </svg>
+            <span class="font-display font-extrabold text-2xl tracking-tight">esellerai</span>
+          </div>
+          <p class="text-sm text-slate-400 leading-relaxed mb-8 max-w-sm">
+            Specialized Amazon consulting and account management for niche brands that demand expert execution and transparent strategy.
+          </p>
+          <div class="flex gap-4">
+            <a href="https://linkedin.com/company/esellerai" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-brand-blue hover:text-white transition-all"><i data-lucide="linkedin" class="w-4 h-4"></i></a>
+            <a href="https://twitter.com/esellerai" target="_blank" rel="noopener noreferrer" class="w-10 h-10 rounded-full bg-white/5 flex items-center justify-center hover:bg-brand-blue hover:text-white transition-all"><i data-lucide="twitter" class="w-4 h-4"></i></a>
+          </div>
+        </div>
+
+        <!-- Links Col 1 -->
+        <div>
+          <h4 class="text-white font-bold mb-6">Services</h4>
+          <ul class="space-y-4 text-sm">
+            <li><a href="#services" class="hover:text-white transition-colors">Account Management</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Amazon PPC</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Listing SEO</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Creative & A+ Content</a></li>
+            <li><a href="#services" class="hover:text-white transition-colors">Setup & Launch</a></li>
+          </ul>
+        </div>
+
+        <!-- Links Col 2 -->
+        <div>
+          <h4 class="text-white font-bold mb-6">Company</h4>
+          <ul class="space-y-4 text-sm">
+            <li><a href="#why-us" class="hover:text-white transition-colors">Why esellerai</a></li>
+            <li><a href="#results" class="hover:text-white transition-colors">Case Studies</a></li>
+            <li><a href="#pricing" class="hover:text-white transition-colors">Pricing Structure</a></li>
+            <li><a href="#contact" class="hover:text-white transition-colors">Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Contact Col -->
+        <div>
+          <h4 class="text-white font-bold mb-6">Get in Touch</h4>
+          <ul class="space-y-4 text-sm">
+            <li class="flex items-start gap-3">
+              <i data-lucide="map-pin" class="w-5 h-5 text-brand-blue shrink-0"></i>
+              <span>Toronto, Ontario<br>Canada</span>
+            </li>
+            <li class="flex items-center gap-3">
+              <i data-lucide="mail" class="w-5 h-5 text-brand-blue shrink-0"></i>
+              <a href="mailto:hello@esellerai.com" class="hover:text-white transition-colors">hello@esellerai.com</a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+      
+      <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+        <p>&copy; 2026 esellerai. All rights reserved.</p>
+        <div class="flex gap-6">
+          <a href="javascript:void(0)" class="hover:text-white transition-colors cursor-default">Privacy Policy</a>
+          <a href="javascript:void(0)" class="hover:text-white transition-colors cursor-default">Terms of Service</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Initialize Scripts -->
+  <script>
+    // Initialize Icons
+    lucide.createIcons();
+
+    // Mobile Menu Logic
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    const nav = document.getElementById('main-nav');
+
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+      menu.classList.toggle('flex');
+      
+      // Change icon
+      if (menu.classList.contains('hidden')) {
+        btn.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
+      } else {
+        btn.innerHTML = '<i data-lucide="x" class="w-6 h-6"></i>';
+      }
+      lucide.createIcons();
+    });
+
+    // Close mobile menu on link click
+    menu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        menu.classList.add('hidden');
+        menu.classList.remove('flex');
+        btn.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
+        lucide.createIcons();
+      });
+    });
+
+    // Sticky Header Styling on Scroll
+    window.addEventListener('scroll', () => {
+      if (window.scrollY > 20) {
+        nav.classList.add('shadow-md');
+      } else {
+        nav.classList.remove('shadow-md');
+      }
+    });
+  </script>
+</body>
+</html>

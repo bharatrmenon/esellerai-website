@@ -4,15 +4,26 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>esellerai | Full-Service Amazon Growth Agency for Niche Brands</title>
-  
+
+  <!-- Open Graph / Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://esellerai.com/" />
+  <meta property="og:title" content="esellerai | Full-Service Amazon Growth Agency" />
+  <meta property="og:description" content="Deep, hands-on Amazon account management, PPC restructuring, and SEO execution for niche brands. Senior-level human strategy with AI-accelerated workflows." />
+  <meta property="og:image" content="https://esellerai.com/og-image.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="esellerai | Full-Service Amazon Growth Agency" />
+  <meta name="twitter:description" content="Deep, hands-on Amazon account management, PPC restructuring, and SEO execution for niche brands." />
+  <meta name="description" content="esellerai is a specialized Amazon consulting agency providing full account management, PPC advertising, listing SEO, and creative content for niche brands. A Hyacinth Advising Company, registered in Ontario, Canada." />
+
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet">
-  
+
   <!-- Icons -->
   <script src="https://unpkg.com/lucide@latest"></script>
-  
+
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
@@ -59,7 +70,7 @@
       color: #334155;
       -webkit-font-smoothing: antialiased;
     }
-    
+
     /* Mega Menu Hover Logic */
     .group:hover .mega-menu {
       opacity: 1;
@@ -71,25 +82,67 @@
       transform: translateY(10px);
     }
 
-    /* Subtle background pattern for specific sections */
+    /* Subtle background pattern */
     .bg-dot-pattern {
       background-image: radial-gradient(#CBD5E1 1px, transparent 1px);
       background-size: 24px 24px;
     }
 
     /* Hide scrollbar for mobile swipeable elements */
-    .hide-scrollbar::-webkit-scrollbar {
-      display: none;
+    .hide-scrollbar::-webkit-scrollbar { display: none; }
+    .hide-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+
+    /* Hyacinth tooltip */
+    .hyacinth-tooltip { position: relative; display: inline-block; }
+    .hyacinth-tooltip .tooltip-text {
+      visibility: hidden; opacity: 0;
+      width: 220px; background: #1A2F4C; color: #e2e8f0;
+      font-size: 11px; line-height: 1.5; font-family: 'Inter', sans-serif;
+      text-align: left; border-radius: 8px; padding: 10px 12px;
+      position: absolute; z-index: 100; bottom: 130%; left: 50%;
+      transform: translateX(-50%);
+      transition: opacity 0.2s ease, visibility 0.2s ease;
+      pointer-events: none;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.3);
     }
-    .hide-scrollbar {
-      -ms-overflow-style: none;
-      scrollbar-width: none;
+    .hyacinth-tooltip .tooltip-text::after {
+      content: ''; position: absolute; top: 100%; left: 50%;
+      transform: translateX(-50%);
+      border: 6px solid transparent;
+      border-top-color: #1A2F4C;
     }
+    .hyacinth-tooltip:hover .tooltip-text,
+    .hyacinth-tooltip:focus-within .tooltip-text { visibility: visible; opacity: 1; }
+
+    /* Mobile hero improvements */
+    @media (max-width: 1023px) {
+      .hero-dashboard { transform: scale(0.92); transform-origin: top center; }
+    }
+    @media (max-width: 640px) {
+      .hero-dashboard { transform: scale(0.88); transform-origin: top center; }
+    }
+
+    /* Form success state */
+    .form-success { display: none; }
+    .form-success.active { display: flex; }
+
+    /* Mobile CTA bar */
+    .mobile-cta-bar {
+      position: fixed; bottom: 0; left: 0; right: 0;
+      z-index: 40; background: #0B192C;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding: 12px 20px;
+      display: flex; gap: 12px;
+    }
+    @media (min-width: 1024px) { .mobile-cta-bar { display: none; } }
   </style>
 </head>
-<body id="top" class="relative selection:bg-brand-blue selection:text-white overflow-x-hidden">
+<body id="top" class="relative selection:bg-brand-blue selection:text-white overflow-x-hidden pb-[72px] lg:pb-0">
 
-  <!-- Utility Top Bar -->
+  <!-- Skip to content -->
+  <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:px-4 focus:py-2 focus:bg-brand-accent focus:text-white focus:rounded-md focus:font-bold">Skip to content</a>
+
+  <!-- Utility Top Bar (desktop only) -->
   <div class="bg-brand-navy text-white text-xs font-medium py-2 px-6 hidden lg:block">
     <div class="max-w-7xl mx-auto flex justify-between items-center">
       <div class="flex items-center gap-6">
@@ -104,34 +157,35 @@
 
   <!-- Main Navigation -->
   <header class="sticky top-0 w-full z-50 bg-white/95 backdrop-blur-md border-b border-brand-border shadow-sm transition-all duration-300" id="main-nav">
-    <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
-      
-      <!-- Brand Logo -->
-      <a href="#top" class="flex items-center gap-2 sm:gap-3">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 h-16 sm:h-20 flex items-center justify-between">
+
+      <!-- Brand Logo (new custom mark) -->
+      <a href="#top" class="flex items-center gap-2 sm:gap-3" aria-label="esellerai home">
         <div class="relative w-7 h-7 sm:w-8 sm:h-8 flex items-center justify-center text-brand-navy shrink-0">
-          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full">
+          <svg viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full" aria-hidden="true">
             <path d="M16 2L2 9L16 16L30 9L16 2Z" fill="currentColor" fill-opacity="0.1" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
             <path d="M2 23L16 30L30 23" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
             <path d="M2 16L16 23L30 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-            <circle cx="16" cy="9" r="3.5" fill="var(--brand-accent)"/>
+            <circle cx="16" cy="9" r="3.5" fill="#F59E0B"/>
           </svg>
         </div>
         <div class="flex flex-col">
           <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight text-brand-navy leading-none">eseller<span class="text-brand-blue">ai</span></span>
-          <span class="text-[7px] sm:text-[9px] text-brand-accent font-bold tracking-[0.1em] sm:tracking-[0.15em] uppercase mt-1 leading-none">A Hyacinth Advising Company</span>
+          <span class="hyacinth-tooltip">
+            <span class="text-[7px] sm:text-[9px] text-brand-accent font-bold tracking-[0.1em] sm:tracking-[0.15em] uppercase mt-0.5 leading-none underline decoration-dotted cursor-help">A Hyacinth Advising Company</span>
+            <span class="tooltip-text">esellerai is operated by Hyacinth Advising, a consulting firm registered in Ontario, Canada.</span>
+          </span>
         </div>
       </a>
-      
+
       <!-- Desktop Menu -->
-      <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-700 h-full">
-        
+      <nav class="hidden lg:flex items-center gap-8 text-sm font-semibold text-slate-700 h-full" aria-label="Primary navigation">
+
         <!-- Services Dropdown (Mega Menu) -->
         <div class="group h-full flex items-center relative">
-          <button class="flex items-center gap-1.5 hover:text-brand-blue transition-colors h-full">
+          <button class="flex items-center gap-1.5 hover:text-brand-blue transition-colors h-full" aria-haspopup="true" aria-expanded="false">
             Services <i data-lucide="chevron-down" class="w-4 h-4 transition-transform group-hover:rotate-180"></i>
           </button>
-          
-          <!-- Dropdown Content -->
           <div class="mega-menu absolute top-full left-1/2 -translate-x-1/2 w-[700px] bg-white border border-brand-border rounded-xl shadow-corporate-lg opacity-0 invisible p-6 grid grid-cols-2 gap-x-8 gap-y-6 before:absolute before:-top-4 before:left-0 before:w-full before:h-4">
             <div>
               <div class="text-xs font-bold text-slate-400 uppercase tracking-wider mb-3">Core Services</div>
@@ -179,8 +233,6 @@
                 </li>
               </ul>
             </div>
-            
-            <!-- Bottom Banner inside Mega Menu -->
             <div class="col-span-2 mt-2 pt-5 border-t border-brand-border flex items-center justify-between">
               <div class="flex items-center gap-2 text-sm font-semibold text-brand-navy">
                 <i data-lucide="rocket" class="w-5 h-5 text-brand-accent"></i> Just starting out? Check out our Setup & Launch package.
@@ -190,85 +242,76 @@
           </div>
         </div>
 
-        <!-- Standard Links -->
         <a href="#results" class="hover:text-brand-blue transition-colors">Results</a>
         <a href="#pricing" class="hover:text-brand-blue transition-colors">Pricing Structure</a>
         <a href="#why-us" class="hover:text-brand-blue transition-colors">Why esellerai</a>
-        
       </nav>
 
-      <!-- CTA -->
+      <!-- Desktop CTA -->
       <div class="hidden lg:flex items-center gap-4">
         <a href="#contact" class="px-6 py-2.5 text-sm font-bold text-white bg-brand-accent rounded-md hover:bg-brand-accentHover shadow-md transition-all duration-300 transform hover:-translate-y-0.5">
           Get a Free Audit
         </a>
       </div>
-      
+
       <!-- Mobile Menu Button -->
-      <button class="lg:hidden text-brand-navy hover:text-brand-blue" id="mobile-menu-btn">
+      <button class="lg:hidden text-brand-navy hover:text-brand-blue p-2 -mr-2" id="mobile-menu-btn" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu">
         <i data-lucide="menu" class="w-6 h-6"></i>
       </button>
     </div>
   </header>
 
-  <!-- Mobile Menu Overlay (Hidden by default) -->
-  <div id="mobile-menu" class="fixed inset-0 bg-white z-40 hidden flex-col pt-24 px-6 overflow-y-auto">
-    <div class="flex flex-col gap-6 text-xl font-display font-bold text-brand-navy">
-      <a href="#services" class="border-b border-brand-border pb-4">Our Services</a>
-      <a href="#results" class="border-b border-brand-border pb-4">Real Results</a>
-      <a href="#pricing" class="border-b border-brand-border pb-4">Pricing Structure</a>
-      <a href="#why-us" class="border-b border-brand-border pb-4">Why esellerai</a>
-      <a href="#contact" class="text-brand-blue mt-4">Book a Free Audit</a>
+  <!-- Mobile Menu Overlay -->
+  <div id="mobile-menu" class="fixed inset-0 bg-white z-40 hidden flex-col overflow-y-auto" style="padding-top: 80px;">
+    <div class="flex flex-col px-6 py-6 gap-1">
+      <a href="#services" class="flex items-center justify-between py-4 border-b border-brand-border font-display font-bold text-xl text-brand-navy">Our Services <i data-lucide="chevron-right" class="w-5 h-5 text-slate-400"></i></a>
+      <a href="#results" class="flex items-center justify-between py-4 border-b border-brand-border font-display font-bold text-xl text-brand-navy">Real Results <i data-lucide="chevron-right" class="w-5 h-5 text-slate-400"></i></a>
+      <a href="#pricing" class="flex items-center justify-between py-4 border-b border-brand-border font-display font-bold text-xl text-brand-navy">Pricing Structure <i data-lucide="chevron-right" class="w-5 h-5 text-slate-400"></i></a>
+      <a href="#why-us" class="flex items-center justify-between py-4 border-b border-brand-border font-display font-bold text-xl text-brand-navy">Why esellerai <i data-lucide="chevron-right" class="w-5 h-5 text-slate-400"></i></a>
+      <a href="mailto:hello@esellerai.com" class="flex items-center justify-between py-4 border-b border-brand-border font-display font-bold text-xl text-brand-navy">hello@esellerai.com <i data-lucide="mail" class="w-5 h-5 text-slate-400"></i></a>
+      <a href="#contact" class="mt-6 w-full py-4 bg-brand-accent text-white font-bold text-center rounded-xl text-lg">Book a Free Audit →</a>
     </div>
   </div>
 
-  <main class="overflow-x-hidden">
-    <!-- Corporate Hero Section -->
-    <section class="relative pt-12 md:pt-20 pb-16 lg:pt-32 lg:pb-32 px-6 overflow-hidden bg-brand-gray w-full">
-      <!-- Decorative background element -->
+  <main id="main-content" class="overflow-x-hidden">
+
+    <!-- Hero Section -->
+    <section class="relative pt-10 md:pt-16 pb-12 lg:pt-28 lg:pb-28 px-4 sm:px-6 overflow-hidden bg-brand-gray w-full">
       <div class="absolute top-0 right-0 w-1/2 h-full bg-brand-navy rounded-bl-[100px] hidden lg:block"></div>
       <div class="absolute inset-0 bg-dot-pattern opacity-50 pointer-events-none"></div>
 
       <div class="max-w-7xl mx-auto relative z-10 w-full">
-        <div class="grid lg:grid-cols-2 gap-12 lg:gap-16 items-center w-full">
-          
+        <div class="grid lg:grid-cols-2 gap-8 lg:gap-16 items-center w-full">
+
           <!-- Hero Text (Left) -->
           <div class="max-w-2xl w-full">
-            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white border border-brand-border text-brand-blue text-xs font-bold tracking-widest uppercase mb-6 shadow-sm animate-float-slow">
+            <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-md bg-white border border-brand-border text-brand-blue text-xs font-bold tracking-widest uppercase mb-5 shadow-sm animate-float-slow">
               <span class="w-2 h-2 rounded-full bg-brand-accent animate-pulse"></span>
               Precision Amazon Scaling
             </div>
-            
-            <h1 class="font-display text-4xl sm:text-5xl lg:text-6xl font-extrabold tracking-tight mb-5 leading-[1.1] text-brand-navy">
-              Scale your Amazon brand. <br class="hidden sm:block" />
+
+            <h1 class="font-display text-3xl sm:text-4xl lg:text-5xl xl:text-6xl font-extrabold tracking-tight mb-4 leading-[1.1] text-brand-navy">
+              Scale your Amazon brand.<br class="hidden sm:block" />
               <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-blue to-cyan-500">Without the agency bloat.</span>
             </h1>
-            
-            <p class="text-base sm:text-lg text-slate-600 mb-8 leading-relaxed font-medium">
-              We provide deep, hands-on account management, PPC restructuring, and SEO execution for niche brands. Combining senior-level human strategy with AI-accelerated workflows.
+
+            <p class="text-base sm:text-lg text-slate-600 mb-7 leading-relaxed font-medium max-w-xl">
+              Deep, hands-on account management, PPC restructuring, and SEO execution for niche brands. Senior-level human strategy paired with AI-accelerated workflows.
             </p>
-            
-            <div class="flex flex-col sm:flex-row gap-3 sm:gap-4 w-full">
-              <a href="#contact" class="w-full sm:w-auto px-6 py-4 rounded-md bg-brand-accent text-white font-bold text-center hover:bg-brand-accentHover transition-colors shadow-lg hover:shadow-xl transform hover:-translate-y-0.5">
+
+            <div class="flex flex-col sm:flex-row gap-3 w-full">
+              <a href="#contact" class="w-full sm:w-auto px-6 py-3.5 rounded-md bg-brand-accent text-white font-bold text-center hover:bg-brand-accentHover transition-colors shadow-lg hover:shadow-xl">
                 Book a Discovery Call
               </a>
-              <a href="#services" class="w-full sm:w-auto px-6 py-4 rounded-md bg-white text-brand-navy border border-brand-border font-bold text-center hover:bg-slate-50 transition-colors shadow-sm">
+              <a href="#services" class="w-full sm:w-auto px-6 py-3.5 rounded-md bg-white text-brand-navy border border-brand-border font-bold text-center hover:bg-slate-50 transition-colors shadow-sm">
                 View Our Services
               </a>
             </div>
 
-            <div class="mt-8 flex items-center gap-3 sm:gap-4 text-xs sm:text-sm font-medium text-slate-500">
-              <div class="flex -space-x-2">
-                <div class="w-6 h-6 sm:w-8 sm:h-8 rounded-full border-2 border-white bg-slate-200"></div>
-                <div class="w-6 h-6 sm:w-8 sm:h-8 rounded-full border-2 border-white bg-slate-300"></div>
-                <div class="w-6 h-6 sm:w-8 sm:h-8 rounded-full border-2 border-white bg-slate-400"></div>
-              </div>
-              <div>Trusted by 50+ scaling brands</div>
-            </div>
+            <p class="mt-5 text-sm font-semibold text-slate-500">Trusted by 50+ scaling brands across North America</p>
 
-            <!-- Inline Reviews (Stacked perfectly on mobile) -->
-            <div class="mt-8 grid grid-cols-1 sm:grid-cols-2 gap-4 w-full">
-              <!-- Review 1 -->
+            <!-- Inline Reviews -->
+            <div class="mt-6 grid grid-cols-1 sm:grid-cols-2 gap-3 w-full">
               <div class="bg-white p-4 rounded-xl shadow-sm border border-brand-border flex flex-col w-full">
                 <div class="flex gap-1 mb-2">
                   <i data-lucide="star" class="w-3.5 h-3.5 fill-brand-accent text-brand-accent"></i>
@@ -279,12 +322,10 @@
                 </div>
                 <p class="text-xs text-slate-600 font-medium italic mb-3 leading-relaxed">"A game-changer for our B2B catalog. Our organic sales doubled within 90 days."</p>
                 <div class="flex items-center gap-2 mt-auto">
-                  <div class="w-6 h-6 rounded-full bg-brand-navy text-white flex items-center justify-center text-[10px] font-bold">P</div>
+                  <div class="w-6 h-6 rounded-full bg-brand-navy text-white flex items-center justify-center text-[10px] font-bold shrink-0">P</div>
                   <div class="text-xs font-bold text-brand-navy">Team Pentagon Safety</div>
                 </div>
               </div>
-
-              <!-- Review 2 -->
               <div class="bg-white p-4 rounded-xl shadow-sm border border-brand-border flex flex-col w-full">
                 <div class="flex gap-1 mb-2">
                   <i data-lucide="star" class="w-3.5 h-3.5 fill-brand-accent text-brand-accent"></i>
@@ -295,540 +336,556 @@
                 </div>
                 <p class="text-xs text-slate-600 font-medium italic mb-3 leading-relaxed">"They fixed our ACOS nightmare. Highly technical and incredibly transparent."</p>
                 <div class="flex items-center gap-2 mt-auto">
-                  <div class="w-6 h-6 rounded-full bg-brand-blue text-white flex items-center justify-center text-[10px] font-bold">D</div>
+                  <div class="w-6 h-6 rounded-full bg-brand-blue text-white flex items-center justify-center text-[10px] font-bold shrink-0">D</div>
                   <div class="text-xs font-bold text-brand-navy">Team Datawize Tech</div>
                 </div>
               </div>
             </div>
-            
           </div>
 
-          <!-- Hero Graphic (Right / Bottom on Mobile) -->
-          <div class="flex items-center justify-center relative w-full h-full mt-6 lg:mt-0">
-            <!-- Add a mobile-only background blob to help it stand out since the navy split is desktop-only -->
-            <div class="absolute inset-0 bg-brand-navy/5 rounded-3xl blur-2xl lg:hidden"></div>
-            
-            <div class="relative w-full max-w-[500px]">
-              
+          <!-- Hero Dashboard (Right) -->
+          <div class="flex items-center justify-center relative w-full mt-4 lg:mt-0">
+            <div class="absolute inset-0 bg-brand-navy/5 rounded-3xl blur-2xl lg:hidden pointer-events-none"></div>
+            <div class="relative w-full max-w-[480px] mx-auto hero-dashboard">
               <!-- Main Dashboard Card -->
-              <div class="bg-white p-4 sm:p-6 rounded-2xl shadow-corporate-lg relative z-10 border border-brand-border w-full overflow-hidden">
-                <!-- Header -->
-                <div class="flex justify-between items-center mb-5 border-b border-brand-border pb-4">
+              <div class="bg-white p-4 sm:p-5 rounded-2xl shadow-corporate-lg relative z-10 border border-brand-border w-full overflow-hidden">
+                <!-- Header KPI Row -->
+                <div class="flex justify-between items-center mb-4 border-b border-brand-border pb-4">
                   <div>
-                    <div class="text-[10px] sm:text-xs text-slate-500 font-bold uppercase tracking-wider">Total Sales (YTD)</div>
-                    <div class="text-2xl sm:text-3xl font-display font-bold text-brand-navy mt-1">$2,450,890.00</div>
+                    <div class="text-[10px] text-slate-500 font-bold uppercase tracking-wider">Total Sales (YTD)</div>
+                    <div class="text-2xl sm:text-3xl font-display font-bold text-brand-navy mt-1">$2,450,890</div>
                   </div>
-                  <div class="bg-green-100 text-green-700 px-2 sm:px-3 py-1 rounded-full text-[10px] sm:text-sm font-bold flex items-center gap-1 shrink-0 ml-2">
+                  <div class="bg-green-100 text-green-700 px-2 sm:px-3 py-1 rounded-full text-xs font-bold flex items-center gap-1 shrink-0 ml-2">
                     <i data-lucide="trending-up" class="w-3 h-3 sm:w-4 sm:h-4"></i> +42.5%
                   </div>
                 </div>
-                
-                <!-- Multi-Metric Grid -->
-                <div class="grid grid-cols-3 gap-2 sm:gap-3 mb-5">
-                  <div class="bg-slate-50 p-2 sm:p-3 rounded-xl border border-brand-border text-center sm:text-left">
-                    <div class="text-[8px] sm:text-[10px] text-slate-500 font-bold uppercase tracking-wider mb-1">Avg. TACOS</div>
-                    <div class="text-sm sm:text-lg font-display font-bold text-brand-navy flex items-center justify-center sm:justify-between">
-                      8.4% <i data-lucide="arrow-down-right" class="w-3 h-3 text-green-600 hidden sm:block"></i>
-                    </div>
+                <!-- 4-metric strip -->
+                <div class="grid grid-cols-4 gap-2 mb-4">
+                  <div class="bg-slate-50 p-2 rounded-xl border border-brand-border text-center">
+                    <div class="text-[8px] text-slate-500 font-bold uppercase tracking-wider mb-1">TACOS</div>
+                    <div class="text-sm font-display font-bold text-brand-navy">8.4%</div>
+                    <div class="text-[8px] text-green-600 font-bold mt-0.5">↓ Good</div>
                   </div>
-                  <div class="bg-slate-50 p-2 sm:p-3 rounded-xl border border-brand-border text-center sm:text-left">
-                    <div class="text-[8px] sm:text-[10px] text-slate-500 font-bold uppercase tracking-wider mb-1">Avg. ROAS</div>
-                    <div class="text-sm sm:text-lg font-display font-bold text-brand-navy flex items-center justify-center sm:justify-between">
-                      4.2x <i data-lucide="arrow-up-right" class="w-3 h-3 text-green-600 hidden sm:block"></i>
-                    </div>
+                  <div class="bg-slate-50 p-2 rounded-xl border border-brand-border text-center">
+                    <div class="text-[8px] text-slate-500 font-bold uppercase tracking-wider mb-1">ROAS</div>
+                    <div class="text-sm font-display font-bold text-brand-navy">4.2x</div>
+                    <div class="text-[8px] text-green-600 font-bold mt-0.5">↑ +0.6x</div>
                   </div>
-                  <div class="bg-slate-50 p-2 sm:p-3 rounded-xl border border-brand-border text-center sm:text-left">
-                    <div class="text-[8px] sm:text-[10px] text-slate-500 font-bold uppercase tracking-wider mb-1">Conversion</div>
-                    <div class="text-sm sm:text-lg font-display font-bold text-brand-navy flex items-center justify-center sm:justify-between">
-                      24.1% <i data-lucide="arrow-up-right" class="w-3 h-3 text-green-600 hidden sm:block"></i>
-                    </div>
+                  <div class="bg-slate-50 p-2 rounded-xl border border-brand-border text-center">
+                    <div class="text-[8px] text-slate-500 font-bold uppercase tracking-wider mb-1">CVR</div>
+                    <div class="text-sm font-display font-bold text-brand-navy">24.1%</div>
+                    <div class="text-[8px] text-green-600 font-bold mt-0.5">↑ +3.2%</div>
+                  </div>
+                  <div class="bg-slate-50 p-2 rounded-xl border border-brand-border text-center">
+                    <div class="text-[8px] text-slate-500 font-bold uppercase tracking-wider mb-1">Units</div>
+                    <div class="text-sm font-display font-bold text-brand-navy">8,312</div>
+                    <div class="text-[8px] text-green-600 font-bold mt-0.5">↑ +18%</div>
                   </div>
                 </div>
-
-                <!-- Two Charts Row -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 sm:gap-4 mb-4">
-                  <!-- Chart 1: Revenue Bar Chart -->
-                  <div class="border border-brand-border rounded-xl p-3 sm:p-4 bg-white shadow-sm flex flex-col justify-between">
-                    <div class="text-[9px] sm:text-[10px] text-slate-500 font-bold mb-3 uppercase tracking-wider flex justify-between items-center">
-                      <span>Revenue (30d)</span>
-                    </div>
-                    <div class="h-16 sm:h-20 w-full flex items-end gap-1 sm:gap-1.5">
-                      <div class="w-full bg-slate-100 rounded-t-sm h-[30%] hover:bg-brand-blueLight transition-colors"></div>
-                      <div class="w-full bg-slate-100 rounded-t-sm h-[45%] hover:bg-brand-blueLight transition-colors"></div>
-                      <div class="w-full bg-slate-200 rounded-t-sm h-[40%] hover:bg-brand-blueLight transition-colors"></div>
-                      <div class="w-full bg-slate-200 rounded-t-sm h-[60%] hover:bg-brand-blueLight transition-colors"></div>
-                      <div class="w-full bg-brand-blueLight rounded-t-sm h-[55%] hover:bg-brand-blue transition-colors"></div>
-                      <div class="w-full bg-brand-blue rounded-t-sm h-[80%] transition-colors relative group"></div>
-                      <div class="w-full bg-brand-navy rounded-t-sm h-[100%] shadow-sm relative group"></div>
+                <!-- Revenue bar chart — taller to fill space -->
+                <div class="border border-brand-border rounded-xl p-3 bg-white shadow-sm mb-3">
+                  <div class="flex justify-between items-center mb-2">
+                    <div class="text-[9px] text-slate-500 font-bold uppercase tracking-wider">Revenue (Last 8 Weeks)</div>
+                    <span class="text-green-600 bg-green-50 px-1.5 py-0.5 rounded text-[8px] font-bold">↑ +42.5% YoY</span>
+                  </div>
+                  <div style="height:80px;width:100%;display:flex;align-items:flex-end;gap:4px;">
+                    <div style="flex:1;height:28%;background:#e2e8f0;border-radius:2px 2px 0 0;"></div>
+                    <div style="flex:1;height:40%;background:#e2e8f0;border-radius:2px 2px 0 0;"></div>
+                    <div style="flex:1;height:36%;background:#cbd5e1;border-radius:2px 2px 0 0;"></div>
+                    <div style="flex:1;height:52%;background:#cbd5e1;border-radius:2px 2px 0 0;"></div>
+                    <div style="flex:1;height:60%;background:#DBEAFE;border-radius:2px 2px 0 0;"></div>
+                    <div style="flex:1;height:75%;background:#2563EB;border-radius:2px 2px 0 0;"></div>
+                    <div style="flex:1;height:88%;background:#0B192C;border-radius:2px 2px 0 0;"></div>
+                    <div style="flex:1;height:100%;background:#0B192C;border-radius:2px 2px 0 0;position:relative;">
+                      <div style="position:absolute;top:-16px;left:50%;transform:translateX(-50%);font-size:7px;font-weight:700;color:#0B192C;white-space:nowrap;">$312k</div>
                     </div>
                   </div>
-
-                  <!-- Chart 2: ACOS Area Chart -->
-                  <div class="border border-brand-border rounded-xl p-3 sm:p-4 bg-white shadow-sm flex flex-col justify-between">
-                    <div class="text-[9px] sm:text-[10px] text-slate-500 font-bold mb-3 uppercase tracking-wider flex justify-between items-center">
+                  <div class="flex justify-between mt-1.5">
+                    <span class="text-[7px] text-slate-400">Wk 1</span>
+                    <span class="text-[7px] text-slate-400">Wk 8</span>
+                  </div>
+                </div>
+                <!-- ACOS + Breakdown side by side -->
+                <div class="grid grid-cols-2 gap-3 mb-3">
+                  <div class="border border-brand-border rounded-xl p-3 bg-white shadow-sm">
+                    <div class="text-[9px] text-slate-500 font-bold mb-1 uppercase tracking-wider flex justify-between items-center">
                       <span>ACOS Trend</span>
-                      <span class="text-green-600 bg-green-50 px-1.5 py-0.5 rounded text-[8px] sm:text-[9px]">-12%</span>
+                      <span class="text-green-600 bg-green-50 px-1.5 py-0.5 rounded text-[8px] font-bold">↓ -12%</span>
                     </div>
-                    <div class="h-16 sm:h-20 w-full relative">
-                      <svg viewBox="0 0 100 40" class="w-full h-full overflow-visible" preserveAspectRatio="none">
-                        <!-- Smooth line curve (Downward trend) with vector-effect to keep it sharp -->
-                        <path d="M0,10 Q15,30 30,15 T60,25 T100,35" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
-                        <!-- Area gradient under line -->
-                        <path d="M0,10 Q15,30 30,15 T60,25 T100,35 L100,40 L0,40 Z" fill="url(#gradientAcos)" opacity="0.3"/>
+                    <div style="height:56px;width:100%;padding-top:8px;">
+                      <svg viewBox="0 0 100 40" style="width:100%;height:100%;overflow:visible;" preserveAspectRatio="none">
                         <defs>
-                          <linearGradient id="gradientAcos" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stop-color="#F59E0B"/>
+                          <linearGradient id="gradAcos" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.3"/>
                             <stop offset="100%" stop-color="#F59E0B" stop-opacity="0"/>
                           </linearGradient>
                         </defs>
-                        <!-- Data point markers -->
-                        <circle cx="60" cy="25" r="2.5" fill="white" stroke="#F59E0B" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
-                        <circle cx="100" cy="35" r="2.5" fill="white" stroke="#F59E0B" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+                        <!-- Wavy downward trend: starts high (~y=8), dips, rises, but overall moves to y=32 -->
+                        <path d="M0,8 Q12,22 25,14 T50,20 T75,26 T100,32" fill="none" stroke="#F59E0B" stroke-width="2" stroke-linecap="round" vector-effect="non-scaling-stroke"/>
+                        <path d="M0,8 Q12,22 25,14 T50,20 T75,26 T100,32 L100,40 L0,40 Z" fill="url(#gradAcos)" opacity="0.35"/>
+                        <circle cx="0" cy="8" r="2.5" fill="white" stroke="#F59E0B" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
+                        <circle cx="100" cy="32" r="2.5" fill="#F59E0B" stroke="white" stroke-width="1.5" vector-effect="non-scaling-stroke"/>
                       </svg>
                     </div>
                   </div>
+                  <div class="border border-brand-border rounded-xl p-3 bg-white shadow-sm flex flex-col justify-between">
+                    <div class="text-[9px] text-slate-500 font-bold uppercase tracking-wider mb-2">Sales Mix</div>
+                    <div>
+                      <div class="flex justify-between text-[8px] font-bold mb-1">
+                        <span class="text-brand-navy">Organic 68%</span>
+                        <span class="text-brand-blue">Ads 32%</span>
+                      </div>
+                      <div class="w-full h-2.5 rounded-full bg-slate-100 flex overflow-hidden">
+                        <div class="h-full bg-brand-navy rounded-l-full" style="width:68%"></div>
+                        <div class="h-full bg-brand-blue rounded-r-full" style="width:32%"></div>
+                      </div>
+                    </div>
+                    <!-- Mini session stats -->
+                    <div class="grid grid-cols-2 gap-1 mt-2">
+                      <div class="bg-slate-50 rounded-lg p-1.5 text-center">
+                        <div class="text-[7px] text-slate-400 font-bold uppercase">Sessions</div>
+                        <div class="text-[10px] font-bold text-brand-navy">34.5k</div>
+                      </div>
+                      <div class="bg-slate-50 rounded-lg p-1.5 text-center">
+                        <div class="text-[7px] text-slate-400 font-bold uppercase">Impressions</div>
+                        <div class="text-[10px] font-bold text-brand-navy">1.2M</div>
+                      </div>
+                    </div>
+                  </div>
                 </div>
-
-                <!-- Chart 3: Sales Breakdown Bar -->
-                <div class="border border-brand-border rounded-xl p-3 sm:p-4 bg-white shadow-sm w-full">
-                  <div class="flex justify-between items-center mb-2.5 sm:mb-3">
-                    <div class="text-[9px] sm:text-[10px] text-slate-500 font-bold uppercase tracking-wider">Sales Breakdown</div>
-                    <div class="text-[9px] sm:text-[10px] font-bold text-brand-navy shrink-0">Org. 68% / Ads 32%</div>
+                <!-- Bottom status bar -->
+                <div class="flex items-center justify-between bg-slate-50 rounded-xl px-3 py-2 border border-brand-border">
+                  <div class="flex items-center gap-1.5">
+                    <div class="w-2 h-2 rounded-full bg-green-400 animate-pulse"></div>
+                    <span class="text-[9px] font-bold text-slate-600">Live dashboard · Updated 2 min ago</span>
                   </div>
-                  <div class="w-full h-2 sm:h-2.5 rounded-full bg-slate-100 flex overflow-hidden">
-                    <div class="h-full bg-brand-navy" style="width: 68%;"></div>
-                    <div class="h-full bg-brand-blue" style="width: 32%;"></div>
-                  </div>
+                  <span class="text-[9px] font-bold text-brand-blue">View Full Report →</span>
                 </div>
               </div>
-
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Client Logos (High Authority - Mobile Compact) -->
+    <!-- Client Logos -->
     <section class="py-8 sm:py-10 border-b border-brand-border bg-white w-full overflow-hidden">
-      <div class="max-w-7xl mx-auto px-6 w-full">
-        <p class="text-[10px] sm:text-xs font-bold tracking-widest text-slate-400 uppercase mb-5 sm:mb-8 text-center">Powering growth for ambitious brands</p>
-        
-        <div class="flex flex-wrap justify-center items-center gap-6 sm:gap-12 md:gap-24 opacity-60 grayscale hover:grayscale-0 transition-all duration-500 w-full">
-          
-          <!-- Pentagon Safety Equipment SVG Logo -->
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 w-full">
+        <p class="text-[10px] sm:text-xs font-bold tracking-widest text-slate-400 uppercase mb-6 text-center">Powering growth for ambitious brands</p>
+        <div class="flex flex-wrap justify-center items-center gap-8 sm:gap-16 md:gap-24 opacity-60 grayscale hover:grayscale-0 transition-all duration-500 w-full">
+          <!-- Pentagon Safety -->
           <div class="flex items-center gap-2 sm:gap-3 text-brand-navy">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-6 h-6 sm:w-8 sm:h-8">
-              <path d="M12 2L22 8.5L18 22H6L2 8.5L12 2Z"/>
-              <path d="M12 22V12"/>
-              <path d="M22 8.5L12 12L2 8.5"/>
-            </svg>
-            <span class="font-display font-extrabold text-base sm:text-xl tracking-tight leading-none">PENTAGON<br><span class="text-[6px] sm:text-[9px] tracking-[0.2em] text-slate-500 font-sans font-bold">SAFETY EQUIPMENT</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="w-6 h-6 sm:w-8 sm:h-8"><path d="M12 2L22 8.5L18 22H6L2 8.5L12 2Z"/><path d="M12 22V12"/><path d="M22 8.5L12 12L2 8.5"/></svg>
+            <span class="font-display font-extrabold text-sm sm:text-xl tracking-tight leading-none">PENTAGON<br><span class="text-[6px] sm:text-[9px] tracking-[0.2em] text-slate-500 font-sans font-bold">SAFETY EQUIPMENT</span></span>
           </div>
-
-          <!-- NanoHope SVG Logo -->
+          <!-- NanoHope -->
           <div class="flex items-center gap-1 sm:gap-2 text-brand-navy">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-brand-blue w-5 h-5 sm:w-7 sm:h-7">
-              <path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12"/>
-              <path d="M12 2C15.5 2 18 6 18 12C18 18 15.5 22 12 22C8.5 22 6 18 6 12C6 6 8.5 2 12 2Z"/>
-              <circle cx="12" cy="12" r="3" fill="currentColor"/>
-            </svg>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="text-brand-blue w-5 h-5 sm:w-7 sm:h-7"><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12"/><path d="M12 2C15.5 2 18 6 18 12C18 18 15.5 22 12 22C8.5 22 6 18 6 12C6 6 8.5 2 12 2Z"/><circle cx="12" cy="12" r="3" fill="currentColor"/></svg>
             <span class="font-sans font-bold text-lg sm:text-2xl tracking-tighter">NanoHope</span>
           </div>
-
-          <!-- Datawize Technologies SVG Logo -->
+          <!-- Datawize -->
           <div class="flex items-center gap-1 sm:gap-2 text-brand-navy">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="text-brand-navy w-6 h-6 sm:w-8 sm:h-8">
-              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
-              <line x1="3" y1="9" x2="21" y2="9"/>
-              <line x1="9" y1="21" x2="9" y2="9"/>
-            </svg>
-            <span class="font-display font-extrabold text-base sm:text-xl">Datawize<span class="text-brand-blue font-normal">Tech</span></span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6 sm:w-8 sm:h-8"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"/><line x1="3" y1="9" x2="21" y2="9"/><line x1="9" y1="21" x2="9" y2="9"/></svg>
+            <span class="font-display font-extrabold text-sm sm:text-xl">Datawize<span class="text-brand-blue font-normal">Tech</span></span>
           </div>
-
         </div>
       </div>
     </section>
 
-    <!-- Services Grid (Snap-Carousel on Mobile) -->
-    <section id="services" class="py-16 sm:py-24 px-0 sm:px-6 bg-white w-full overflow-hidden">
+    <!-- Services Grid -->
+    <section id="services" class="py-14 sm:py-24 px-0 sm:px-6 bg-white w-full overflow-hidden">
       <div class="max-w-7xl mx-auto w-full">
-        <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-16 px-6 sm:px-0">
-          <h2 class="text-brand-blue text-xs sm:text-sm font-bold tracking-widest uppercase mb-2 sm:mb-3">Capabilities</h2>
-          <h3 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4 sm:mb-6">End-to-end Amazon growth.</h3>
-          <p class="text-sm sm:text-lg text-slate-600">We don't just advise; we execute. Our specialized teams manage the complex, daily operations of your Amazon channel so you can focus on product development.</p>
+        <div class="text-center max-w-3xl mx-auto mb-8 sm:mb-14 px-4 sm:px-0">
+          <h2 class="text-brand-blue text-xs sm:text-sm font-bold tracking-widest uppercase mb-2">Capabilities</h2>
+          <h3 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4">End-to-end Amazon growth.</h3>
+          <p class="text-sm sm:text-lg text-slate-600">We don't just advise — we execute. Our specialized teams manage the complex, daily operations of your Amazon channel so you can focus on product development.</p>
         </div>
 
-        <!-- Carousel Container -->
         <div class="relative w-full">
-          <!-- Flex on Mobile (Exactly 1 card width), Grid on Desktop -->
-          <div id="cap-slider" class="flex overflow-x-auto snap-x snap-mandatory gap-4 md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-8 pb-4 md:pb-0 hide-scrollbar px-6 md:px-0 w-full scroll-smooth">
-            
-            <!-- Service Card 1 -->
-            <div class="bg-white border border-brand-border rounded-2xl p-6 sm:p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col h-full group w-full flex-shrink-0 snap-center md:w-auto">
-              <div class="w-10 h-10 sm:w-12 sm:h-12 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-4 sm:mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
-                <i data-lucide="briefcase" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+          <div id="cap-slider" class="flex overflow-x-auto snap-x snap-mandatory gap-4 md:grid md:grid-cols-2 lg:grid-cols-3 md:gap-6 pb-4 md:pb-0 hide-scrollbar px-4 sm:px-0 w-full scroll-smooth">
+
+            <div class="bg-white border border-brand-border rounded-2xl p-5 sm:p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col group w-[85vw] sm:w-[360px] md:w-auto flex-shrink-0 snap-center">
+              <div class="w-10 h-10 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-5 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+                <i data-lucide="briefcase" class="w-5 h-5"></i>
               </div>
-              <h4 class="font-display text-lg sm:text-xl font-bold text-brand-navy mb-2 sm:mb-3">Full Account Management</h4>
-              <p class="text-xs sm:text-sm text-slate-600 mb-6 flex-grow">Complete oversight of your Seller Central. We handle inventory planning, case management, account health, and daily operations.</p>
-              <div class="flex flex-wrap gap-2 mt-auto pt-5 border-t border-slate-100">
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Create Listings</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Account Health</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Inventory Planning</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Case Management</span>
+              <h4 class="font-display text-lg font-bold text-brand-navy mb-2">Full Account Management</h4>
+              <p class="text-sm text-slate-600 mb-5 flex-grow">Complete oversight of your Seller Central. We handle inventory planning, case management, account health, and daily operations.</p>
+              <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-100">
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">Create Listings</span>
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">Account Health</span>
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">Inventory Planning</span>
               </div>
             </div>
 
-            <!-- Service Card 2 -->
-            <div class="bg-white border border-brand-border rounded-2xl p-6 sm:p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col h-full group w-full flex-shrink-0 snap-center md:w-auto">
-              <div class="w-10 h-10 sm:w-12 sm:h-12 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-4 sm:mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
-                <i data-lucide="line-chart" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            <div class="bg-white border border-brand-border rounded-2xl p-5 sm:p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col group w-[85vw] sm:w-[360px] md:w-auto flex-shrink-0 snap-center">
+              <div class="w-10 h-10 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-5 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+                <i data-lucide="line-chart" class="w-5 h-5"></i>
               </div>
-              <h4 class="font-display text-lg sm:text-xl font-bold text-brand-navy mb-2 sm:mb-3">Amazon PPC Advertising</h4>
-              <p class="text-xs sm:text-sm text-slate-600 mb-6 flex-grow">Surgical campaign structures designed to lower wasted spend, decrease ACOS, and aggressively capture market share through Sponsored Ads.</p>
-              <div class="flex flex-wrap gap-2 mt-auto pt-5 border-t border-slate-100">
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Ad Campaigns</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Manage Budget</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Optimize TACOS</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Keyword Bidding</span>
+              <h4 class="font-display text-lg font-bold text-brand-navy mb-2">Amazon PPC Advertising</h4>
+              <p class="text-sm text-slate-600 mb-5 flex-grow">Surgical campaign structures designed to lower wasted spend, decrease ACOS, and aggressively capture market share through Sponsored Ads.</p>
+              <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-100">
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">Ad Campaigns</span>
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">Optimize TACOS</span>
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">Keyword Bidding</span>
               </div>
             </div>
 
-            <!-- Service Card 3 -->
-            <div class="bg-white border border-brand-border rounded-2xl p-6 sm:p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col h-full group w-full flex-shrink-0 snap-center md:w-auto">
-              <div class="w-10 h-10 sm:w-12 sm:h-12 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-4 sm:mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
-                <i data-lucide="search" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            <div class="bg-white border border-brand-border rounded-2xl p-5 sm:p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col group w-[85vw] sm:w-[360px] md:w-auto flex-shrink-0 snap-center">
+              <div class="w-10 h-10 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-5 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+                <i data-lucide="search" class="w-5 h-5"></i>
               </div>
-              <h4 class="font-display text-lg sm:text-xl font-bold text-brand-navy mb-2 sm:mb-3">Listing SEO & Optimization</h4>
-              <p class="text-xs sm:text-sm text-slate-600 mb-6 flex-grow">Keyword-dense, highly readable copywriting. We utilize AI-enhanced research to uncover backend search terms your competitors are missing.</p>
-              <div class="flex flex-wrap gap-2 mt-auto pt-5 border-t border-slate-100">
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Keyword Research</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">SEO Copywriting</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Backend Terms</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Competitor Gap</span>
+              <h4 class="font-display text-lg font-bold text-brand-navy mb-2">Listing SEO & Optimization</h4>
+              <p class="text-sm text-slate-600 mb-5 flex-grow">Keyword-dense, highly readable copywriting. We utilize AI-enhanced research to uncover backend search terms your competitors are missing.</p>
+              <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-100">
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">Keyword Research</span>
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">SEO Copywriting</span>
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">Competitor Gap</span>
               </div>
             </div>
 
-            <!-- Service Card 4 -->
-            <div class="bg-white border border-brand-border rounded-2xl p-6 sm:p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col h-full group w-full flex-shrink-0 snap-center md:w-auto">
-              <div class="w-10 h-10 sm:w-12 sm:h-12 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-4 sm:mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
-                <i data-lucide="image" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            <div class="bg-white border border-brand-border rounded-2xl p-5 sm:p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col group w-[85vw] sm:w-[360px] md:w-auto flex-shrink-0 snap-center">
+              <div class="w-10 h-10 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-5 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+                <i data-lucide="image" class="w-5 h-5"></i>
               </div>
-              <h4 class="font-display text-lg sm:text-xl font-bold text-brand-navy mb-2 sm:mb-3">Creative & A+ Content</h4>
-              <p class="text-xs sm:text-sm text-slate-600 mb-6 flex-grow">Conversion-focused visual strategy. We direct graphic design, infographics, and premium A+ modules that elevate your brand perception.</p>
-              <div class="flex flex-wrap gap-2 mt-auto pt-5 border-t border-slate-100">
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Listing Images</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">A+ Modules</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Infographics</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Brand Storefronts</span>
+              <h4 class="font-display text-lg font-bold text-brand-navy mb-2">Creative & A+ Content</h4>
+              <p class="text-sm text-slate-600 mb-5 flex-grow">Conversion-focused visual strategy. We direct graphic design, infographics, and premium A+ modules that elevate your brand perception on Amazon.</p>
+              <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-100">
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">A+ Modules</span>
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">Infographics</span>
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">Brand Storefronts</span>
               </div>
             </div>
 
-            <!-- Service Card 5 -->
-            <div class="bg-white border border-brand-border rounded-2xl p-6 sm:p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col h-full group w-full flex-shrink-0 snap-center md:w-auto">
-              <div class="w-10 h-10 sm:w-12 sm:h-12 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-4 sm:mb-6 group-hover:bg-brand-blue group-hover:text-white transition-colors">
-                <i data-lucide="rocket" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+            <div class="bg-white border border-brand-border rounded-2xl p-5 sm:p-8 hover:shadow-corporate-lg transition-shadow duration-300 flex flex-col group w-[85vw] sm:w-[360px] md:w-auto flex-shrink-0 snap-center">
+              <div class="w-10 h-10 bg-brand-gray rounded-xl flex items-center justify-center text-brand-blue mb-5 group-hover:bg-brand-blue group-hover:text-white transition-colors">
+                <i data-lucide="rocket" class="w-5 h-5"></i>
               </div>
-              <h4 class="font-display text-lg sm:text-xl font-bold text-brand-navy mb-2 sm:mb-3">Setup & Launch Strategy</h4>
-              <p class="text-xs sm:text-sm text-slate-600 mb-6 flex-grow">Getting started correctly is crucial. We handle Brand Registry, catalog architecture, GS1 compliance, and initial product launch momentum.</p>
-              <div class="flex flex-wrap gap-2 mt-auto pt-5 border-t border-slate-100">
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Brand Registry</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">GS1 Barcodes</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">FBA Setup</span>
-                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200 group-hover:border-brand-blue/20 group-hover:bg-brand-blue/5 group-hover:text-brand-blue transition-colors">Launch Momentum</span>
+              <h4 class="font-display text-lg font-bold text-brand-navy mb-2">Setup & Launch Strategy</h4>
+              <p class="text-sm text-slate-600 mb-5 flex-grow">Getting started correctly is crucial. We handle Brand Registry, catalog architecture, GS1 compliance, and initial product launch momentum.</p>
+              <div class="flex flex-wrap gap-2 mt-auto pt-4 border-t border-slate-100">
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">Brand Registry</span>
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">FBA Setup</span>
+                <span class="px-2 py-1 bg-slate-50 text-slate-500 rounded-md text-[10px] font-bold uppercase tracking-wide border border-slate-200">Launch Momentum</span>
               </div>
             </div>
 
-            <!-- Feature Highlight Card -->
-            <div class="bg-brand-navy rounded-2xl p-6 sm:p-8 shadow-corporate-lg flex flex-col h-full relative overflow-hidden w-full flex-shrink-0 snap-center md:w-auto">
+            <!-- AI Advantage Dark Card -->
+            <div class="bg-brand-navy rounded-2xl p-5 sm:p-8 shadow-corporate-lg flex flex-col relative overflow-hidden w-[85vw] sm:w-[360px] md:w-auto flex-shrink-0 snap-center">
               <div class="absolute top-0 right-0 w-48 h-48 bg-brand-blue/20 rounded-full blur-3xl pointer-events-none"></div>
-              <div class="w-10 h-10 sm:w-12 sm:h-12 bg-white/10 rounded-xl flex items-center justify-center text-brand-accent mb-4 sm:mb-6 relative z-10">
-                <i data-lucide="bot" class="w-5 h-5 sm:w-6 sm:h-6"></i>
+              <div class="w-10 h-10 bg-white/10 rounded-xl flex items-center justify-center text-brand-accent mb-5 relative z-10">
+                <i data-lucide="bot" class="w-5 h-5"></i>
               </div>
-              <h4 class="font-display text-lg sm:text-xl font-bold text-white mb-2 sm:mb-3 relative z-10">The AI Advantage</h4>
-              <p class="text-xs sm:text-sm text-slate-300 mb-6 flex-grow relative z-10">We deploy proprietary AI workflows to conduct competitor analysis, keyword clustering, and listing generation 10x faster than traditional agencies, passing the efficiency onto you.</p>
+              <h4 class="font-display text-lg font-bold text-white mb-2 relative z-10">The AI Advantage</h4>
+              <p class="text-sm text-slate-300 mb-5 flex-grow relative z-10">We deploy proprietary AI workflows to conduct competitor analysis, keyword clustering, and listing generation 10× faster than traditional agencies — passing the efficiency onto you.</p>
+              <a href="#contact" class="mt-auto relative z-10 text-brand-accent font-bold text-sm flex items-center gap-1 hover:underline">Learn more <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
             </div>
-            
           </div>
 
-          <!-- Mobile Carousel Navigation Buttons -->
-          <div class="flex justify-center items-center gap-4 mt-6 md:hidden">
+          <!-- Mobile Carousel Dots + Arrows -->
+          <div class="flex justify-center items-center gap-4 mt-5 md:hidden">
             <button id="cap-prev" class="w-10 h-10 rounded-full bg-white border border-brand-border shadow-sm flex items-center justify-center text-brand-navy hover:bg-slate-50 transition-colors" aria-label="Previous Slide">
               <i data-lucide="chevron-left" class="w-5 h-5"></i>
             </button>
+            <span id="cap-dots" class="flex gap-2"></span>
             <button id="cap-next" class="w-10 h-10 rounded-full bg-white border border-brand-border shadow-sm flex items-center justify-center text-brand-navy hover:bg-slate-50 transition-colors" aria-label="Next Slide">
               <i data-lucide="chevron-right" class="w-5 h-5"></i>
             </button>
           </div>
         </div>
-
       </div>
     </section>
 
-    <!-- Why Us (Agency Comparison - Mobile Condensed) -->
-    <section id="why-us" class="py-16 sm:py-24 px-6 bg-brand-gray border-y border-brand-border w-full">
-      <div class="max-w-7xl mx-auto w-full">
-        <div class="grid lg:grid-cols-2 gap-10 sm:gap-16 items-center w-full">
-          
-          <div class="w-full">
-            <h2 class="text-brand-blue text-xs sm:text-sm font-bold tracking-widest uppercase mb-2 sm:mb-3">The Agency Dilemma</h2>
-            <h3 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4 sm:mb-6">Big agencies aren't built for you. We are.</h3>
-            <p class="text-sm sm:text-lg text-slate-600 mb-6 sm:mb-8 leading-relaxed">
-              Large Amazon agencies operate on volume. They lock you into high minimum retainers, assign your account to junior staff, and rely on cookie-cutter strategies. We built esellerai specifically for niche brands that demand senior-level attention.
-            </p>
-            
-            <ul class="space-y-3 sm:space-y-4">
-              <li class="flex items-start gap-2 sm:gap-3">
-                <div class="bg-white p-1 rounded-full shadow-sm mt-0.5 sm:mt-1 border border-brand-border"><i data-lucide="check" class="w-3 h-3 sm:w-4 sm:h-4 text-brand-blue"></i></div>
-                <div>
-                  <strong class="block text-brand-navy text-sm sm:text-base font-bold">Right-Sized Economics</strong>
-                  <span class="text-slate-600 text-xs sm:text-sm">No bloated retainers. We charge based on scope.</span>
-                </div>
-              </li>
-              <li class="flex items-start gap-2 sm:gap-3">
-                <div class="bg-white p-1 rounded-full shadow-sm mt-0.5 sm:mt-1 border border-brand-border"><i data-lucide="check" class="w-3 h-3 sm:w-4 sm:h-4 text-brand-blue"></i></div>
-                <div>
-                  <strong class="block text-brand-navy text-sm sm:text-base font-bold">Senior Execution</strong>
-                  <span class="text-slate-600 text-xs sm:text-sm">You work directly with experienced Amazon operators.</span>
-                </div>
-              </li>
-              <li class="flex items-start gap-2 sm:gap-3">
-                <div class="bg-white p-1 rounded-full shadow-sm mt-0.5 sm:mt-1 border border-brand-border"><i data-lucide="check" class="w-3 h-3 sm:w-4 sm:h-4 text-brand-blue"></i></div>
-                <div>
-                  <strong class="block text-brand-navy text-sm sm:text-base font-bold">Total Transparency</strong>
-                  <span class="text-slate-600 text-xs sm:text-sm">Clear reporting, weekly check-ins, and shared Slack channels.</span>
-                </div>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Comparison Table (Condensed Padding on Mobile) -->
-          <div class="bg-white rounded-2xl border border-brand-border shadow-corporate overflow-hidden w-full">
-            <div class="grid grid-cols-2 bg-slate-50 border-b border-brand-border">
-              <div class="p-3 sm:p-6 text-center font-bold text-slate-500 text-[11px] sm:text-base border-r border-brand-border">Traditional Agencies</div>
-              <div class="p-3 sm:p-6 text-center font-bold text-brand-blue text-[11px] sm:text-base bg-brand-blueLight/30">esellerai</div>
-            </div>
-            
-            <div class="grid grid-cols-2 border-b border-brand-border">
-              <div class="p-3 sm:p-5 text-center text-xs sm:text-sm text-slate-600 border-r border-brand-border flex flex-col items-center gap-1 sm:gap-2"><i data-lucide="x-circle" class="w-4 h-4 sm:w-5 sm:h-5 text-red-400"></i> High Minimums</div>
-              <div class="p-3 sm:p-5 text-center text-xs sm:text-sm font-semibold text-brand-navy bg-brand-blueLight/10 flex flex-col items-center gap-1 sm:gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 sm:w-5 sm:h-5 text-brand-blue"></i> Custom Pricing</div>
-            </div>
-            
-            <div class="grid grid-cols-2 border-b border-brand-border">
-              <div class="p-3 sm:p-5 text-center text-xs sm:text-sm text-slate-600 border-r border-brand-border flex flex-col items-center gap-1 sm:gap-2"><i data-lucide="x-circle" class="w-4 h-4 sm:w-5 sm:h-5 text-red-400"></i> Junior Managers</div>
-              <div class="p-3 sm:p-5 text-center text-xs sm:text-sm font-semibold text-brand-navy bg-brand-blueLight/10 flex flex-col items-center gap-1 sm:gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 sm:w-5 sm:h-5 text-brand-blue"></i> Senior Operators</div>
-            </div>
-
-            <div class="grid grid-cols-2 border-b border-brand-border">
-              <div class="p-3 sm:p-5 text-center text-xs sm:text-sm text-slate-600 border-r border-brand-border flex flex-col items-center gap-1 sm:gap-2"><i data-lucide="x-circle" class="w-4 h-4 sm:w-5 sm:h-5 text-red-400"></i> 12-Month Lock-ins</div>
-              <div class="p-3 sm:p-5 text-center text-xs sm:text-sm font-semibold text-brand-navy bg-brand-blueLight/10 flex flex-col items-center gap-1 sm:gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 sm:w-5 sm:h-5 text-brand-blue"></i> Flexible Agreements</div>
-            </div>
-
-            <div class="grid grid-cols-2 border-b border-brand-border">
-              <div class="p-3 sm:p-5 text-center text-xs sm:text-sm text-slate-600 border-r border-brand-border flex flex-col items-center gap-1 sm:gap-2"><i data-lucide="x-circle" class="w-4 h-4 sm:w-5 sm:h-5 text-red-400"></i> One-Size-Fits-All</div>
-              <div class="p-3 sm:p-5 text-center text-xs sm:text-sm font-semibold text-brand-navy bg-brand-blueLight/10 flex flex-col items-center gap-1 sm:gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 sm:w-5 sm:h-5 text-brand-blue"></i> Bespoke Roadmaps</div>
-            </div>
-
-            <div class="grid grid-cols-2">
-              <div class="p-3 sm:p-5 text-center text-xs sm:text-sm text-slate-600 border-r border-brand-border flex flex-col items-center gap-1 sm:gap-2"><i data-lucide="x-circle" class="w-4 h-4 sm:w-5 sm:h-5 text-red-400"></i> Slow Processes</div>
-              <div class="p-3 sm:p-5 text-center text-xs sm:text-sm font-semibold text-brand-navy bg-brand-blueLight/10 flex flex-col items-center gap-1 sm:gap-2"><i data-lucide="check-circle-2" class="w-4 h-4 sm:w-5 sm:h-5 text-brand-blue"></i> AI-Accelerated</div>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Real Results Section (Snap-Carousel on Mobile) -->
-    <section id="results" class="py-16 sm:py-24 px-0 sm:px-6 bg-brand-navy text-white relative overflow-hidden w-full">
-      <div class="absolute top-0 right-0 w-1/3 h-full bg-brand-blue/10 rounded-bl-full pointer-events-none blur-3xl"></div>
-      
-      <div class="max-w-7xl mx-auto relative z-10 w-full">
-        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16 px-6 sm:px-0">
-          <h2 class="text-brand-blueLight text-xs sm:text-sm font-bold tracking-widest uppercase mb-2 sm:mb-3">Case Studies</h2>
-          <h3 class="font-display text-3xl sm:text-4xl font-extrabold text-white mb-4 sm:mb-6">We let the numbers speak.</h3>
-          <p class="text-sm sm:text-lg text-slate-300 px-4 sm:px-0">We partner with brands to drive measurable, scalable growth. Here is a snapshot of what our specialized execution looks like in practice.</p>
-        </div>
-
-        <!-- Carousel Container -->
-        <div class="relative w-full max-w-5xl mx-auto">
-          <div id="cases-slider" class="flex overflow-x-auto snap-x snap-mandatory gap-4 md:grid md:grid-cols-2 md:gap-8 pb-4 md:pb-0 hide-scrollbar px-6 md:px-0 w-full scroll-smooth">
-            
-            <!-- Case Study 1 -->
-            <div class="bg-white/5 border border-white/10 p-6 sm:p-10 rounded-2xl hover:bg-white/10 transition-colors w-full flex-shrink-0 snap-center md:w-auto">
-              <div class="flex justify-between items-start mb-4 sm:mb-6">
-                <div class="text-brand-accent font-bold tracking-wide uppercase text-xs sm:text-sm">Home & Kitchen Brand</div>
-                <i data-lucide="trending-up" class="w-5 h-5 sm:w-6 sm:h-6 text-brand-accent"></i>
-              </div>
-              <div class="text-3xl sm:text-4xl font-display font-extrabold text-white mb-3 sm:mb-4">+124% YoY Sales</div>
-              <p class="text-xs sm:text-base text-slate-400 leading-relaxed mb-6">Restructured 40+ legacy PPC campaigns and overhauled A+ content, resulting in a 124% increase in total revenue while simultaneously decreasing ACOS by 14%.</p>
-              <div class="flex gap-2 flex-wrap mt-auto">
-                <span class="px-2.5 py-1 bg-white/10 rounded-md text-[10px] sm:text-xs font-medium text-slate-300">PPC Restructure</span>
-                <span class="px-2.5 py-1 bg-white/10 rounded-md text-[10px] sm:text-xs font-medium text-slate-300">A+ Content</span>
-              </div>
-            </div>
-
-            <!-- Case Study 2 -->
-            <div class="bg-white/5 border border-white/10 p-6 sm:p-10 rounded-2xl hover:bg-white/10 transition-colors w-full flex-shrink-0 snap-center md:w-auto">
-              <div class="flex justify-between items-start mb-4 sm:mb-6">
-                <div class="text-brand-blueLight font-bold tracking-wide uppercase text-xs sm:text-sm">Industrial Safety Supply</div>
-                <i data-lucide="bar-chart-2" class="w-5 h-5 sm:w-6 sm:h-6 text-brand-blueLight"></i>
-              </div>
-              <div class="text-3xl sm:text-4xl font-display font-extrabold text-white mb-3 sm:mb-4">$85k to $210k /mo</div>
-              <p class="text-xs sm:text-base text-slate-400 leading-relaxed mb-6">Full catalog SEO rewrite and strategic inventory forecasting allowed this niche B2B brand to dominate organic search placements within 90 days of launch.</p>
-              <div class="flex gap-2 flex-wrap mt-auto">
-                <span class="px-2.5 py-1 bg-white/10 rounded-md text-[10px] sm:text-xs font-medium text-slate-300">Listing SEO</span>
-                <span class="px-2.5 py-1 bg-white/10 rounded-md text-[10px] sm:text-xs font-medium text-slate-300">Catalog Management</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Mobile Carousel Navigation Buttons -->
-          <div class="flex justify-center items-center gap-4 mt-6 md:hidden">
-            <button id="cases-prev" class="w-10 h-10 rounded-full bg-white/10 border border-white/20 shadow-sm flex items-center justify-center text-white hover:bg-brand-blue hover:border-brand-blue transition-colors" aria-label="Previous Slide">
-              <i data-lucide="chevron-left" class="w-5 h-5"></i>
-            </button>
-            <button id="cases-next" class="w-10 h-10 rounded-full bg-white/10 border border-white/20 shadow-sm flex items-center justify-center text-white hover:bg-brand-blue hover:border-brand-blue transition-colors" aria-label="Next Slide">
-              <i data-lucide="chevron-right" class="w-5 h-5"></i>
-            </button>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- Pricing Section (Mobile Condensed) -->
-    <section id="pricing" class="py-16 sm:py-24 px-6 bg-white w-full">
+    <!-- Why Us -->
+    <section id="why-us" class="py-14 sm:py-24 px-4 sm:px-6 bg-brand-gray border-y border-brand-border w-full">
       <div class="max-w-7xl mx-auto w-full">
         <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
-          <h2 class="text-brand-blue text-xs sm:text-sm font-bold tracking-widest uppercase mb-2 sm:mb-3">Pricing Model</h2>
-          <h3 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4 sm:mb-6">Built on shared success.</h3>
-          <p class="text-sm sm:text-lg text-slate-600 px-4 sm:px-0">Every brand is different. We evaluate your catalog's complexity and upside potential to create a customized, hybrid pricing model that aligns our goals with yours.</p>
+          <h2 class="text-brand-blue text-xs sm:text-sm font-bold tracking-widest uppercase mb-2">The Difference</h2>
+          <h3 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4">Built different by design.</h3>
+          <p class="text-sm sm:text-lg text-slate-600">Most Amazon agencies are volume shops. We aren't. Here's what actually sets us apart.</p>
         </div>
 
-        <div class="grid md:grid-cols-2 gap-6 sm:gap-8 max-w-4xl mx-auto w-full">
-          
-          <!-- Fixed Component -->
-          <div class="bg-white border border-brand-border rounded-2xl p-6 sm:p-10 shadow-sm relative overflow-hidden w-full">
-            <div class="flex items-center gap-3 sm:gap-4 mb-5 sm:mb-6">
-              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-lg bg-slate-100 flex items-center justify-center text-slate-600">
-                <i data-lucide="shield-check" class="w-5 h-5 sm:w-6 sm:h-6"></i>
-              </div>
-              <div>
-                <h4 class="text-lg sm:text-xl font-display font-bold text-brand-navy">Fixed Execution Base</h4>
-                <p class="text-[10px] sm:text-sm text-slate-500 font-medium">To cover the heavy lifting</p>
-              </div>
-            </div>
-            <p class="text-slate-600 mb-6 sm:mb-8 text-xs sm:text-sm leading-relaxed">A lean, manageable monthly fee that covers the actual hands-on operations: daily account checks, case management, standard PPC optimization, and reporting.</p>
-            <ul class="space-y-2 sm:space-y-3 text-xs sm:text-sm text-slate-700 font-medium border-t border-brand-border pt-5 sm:pt-6">
-              <li class="flex items-center gap-2 sm:gap-3"><i data-lucide="minus" class="w-3 h-3 sm:w-4 sm:h-4 text-slate-400"></i> Predictable cash flow</li>
-              <li class="flex items-center gap-2 sm:gap-3"><i data-lucide="minus" class="w-3 h-3 sm:w-4 sm:h-4 text-slate-400"></i> No bloated retainers</li>
-              <li class="flex items-center gap-2 sm:gap-3"><i data-lucide="minus" class="w-3 h-3 sm:w-4 sm:h-4 text-slate-400"></i> Based on catalog size</li>
-            </ul>
-          </div>
-
-          <!-- Performance Component -->
-          <div class="bg-brand-navy rounded-2xl p-6 sm:p-10 shadow-corporate-lg relative overflow-hidden text-white border border-brand-navyLight w-full">
-            <div class="absolute top-0 right-0 w-32 sm:w-48 h-32 sm:h-48 bg-brand-blue/20 rounded-bl-full blur-3xl pointer-events-none"></div>
-            
-            <div class="flex items-center gap-3 sm:gap-4 mb-5 sm:mb-6 relative z-10">
-              <div class="w-10 h-10 sm:w-12 sm:h-12 rounded-lg bg-brand-accent flex items-center justify-center text-brand-navy shadow-[0_0_15px_rgba(245,158,11,0.4)]">
-                <i data-lucide="trending-up" class="w-5 h-5 sm:w-6 sm:h-6"></i>
-              </div>
-              <div>
-                <h4 class="text-lg sm:text-xl font-display font-bold text-white">Performance Incentive</h4>
-                <p class="text-[10px] sm:text-sm text-brand-accent font-medium">Tied directly to growth</p>
-              </div>
-            </div>
-            <p class="text-slate-300 mb-6 sm:mb-8 text-xs sm:text-sm leading-relaxed relative z-10">The remainder of our compensation is performance-based. We take a small percentage of top-line growth or profitability improvements that we directly generate.</p>
-            <ul class="space-y-2 sm:space-y-3 text-xs sm:text-sm text-white font-medium border-t border-white/10 pt-5 sm:pt-6 relative z-10">
-              <li class="flex items-center gap-2 sm:gap-3"><i data-lucide="check" class="w-3 h-3 sm:w-4 sm:h-4 text-brand-accent"></i> Total alignment with revenue goals</li>
-              <li class="flex items-center gap-2 sm:gap-3"><i data-lucide="check" class="w-3 h-3 sm:w-4 sm:h-4 text-brand-accent"></i> We scale when you scale</li>
-              <li class="flex items-center gap-2 sm:gap-3"><i data-lucide="check" class="w-3 h-3 sm:w-4 sm:h-4 text-brand-accent"></i> Evaluated strictly on merit</li>
-            </ul>
-          </div>
-
+        <div class="overflow-x-auto -mx-4 px-4 sm:mx-0 sm:px-0">
+          <table class="w-full min-w-[600px] text-sm border-collapse">
+            <thead>
+              <tr>
+                <th class="text-left py-3 pr-4 font-bold text-slate-500 uppercase tracking-wider text-xs w-1/3">Feature</th>
+                <th class="py-3 px-4 font-bold text-slate-500 uppercase tracking-wider text-xs text-center w-1/3">Typical Agency</th>
+                <th class="py-3 px-4 font-display font-extrabold text-brand-navy uppercase tracking-wider text-xs text-center w-1/3 bg-brand-blueLight rounded-t-xl">esellerai</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-brand-border">
+              <tr>
+                <td class="py-3.5 pr-4 font-semibold text-slate-700">Client roster size</td>
+                <td class="py-3.5 px-4 text-center text-slate-500">50–200+ clients</td>
+                <td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50">Capped for quality</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 pr-4 font-semibold text-slate-700">Account manager</td>
+                <td class="py-3.5 px-4 text-center text-slate-500">Junior-level</td>
+                <td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50">Senior-only execution</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 pr-4 font-semibold text-slate-700">Reporting cadence</td>
+                <td class="py-3.5 px-4 text-center text-slate-500">Monthly PDF</td>
+                <td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50">Weekly live dashboard</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 pr-4 font-semibold text-slate-700">Pricing model</td>
+                <td class="py-3.5 px-4 text-center text-slate-500">Flat retainer</td>
+                <td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50">Hybrid + performance</td>
+              </tr>
+              <tr>
+                <td class="py-3.5 pr-4 font-semibold text-slate-700">AI integration</td>
+                <td class="py-3.5 px-4 text-center text-slate-500"><i data-lucide="x" class="w-4 h-4 text-red-400 inline"></i></td>
+                <td class="py-3.5 px-4 text-center bg-brand-blueLight/50"><i data-lucide="check" class="w-4 h-4 text-green-600 inline font-bold"></i></td>
+              </tr>
+              <tr>
+                <td class="py-3.5 pr-4 font-semibold text-slate-700">Niche brand focus</td>
+                <td class="py-3.5 px-4 text-center text-slate-500"><i data-lucide="x" class="w-4 h-4 text-red-400 inline"></i></td>
+                <td class="py-3.5 px-4 text-center bg-brand-blueLight/50 rounded-b-xl"><i data-lucide="check" class="w-4 h-4 text-green-600 inline font-bold"></i></td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </section>
 
-    <!-- Professional Contact Section -->
-    <section id="contact" class="py-16 sm:py-24 px-6 bg-brand-navy text-white relative border-t border-brand-navyLight overflow-hidden w-full">
-      <!-- Decorative BG -->
+    <!-- Results -->
+    <section id="results" class="py-14 sm:py-24 px-0 sm:px-6 bg-brand-navy text-white relative overflow-hidden w-full">
+      <div class="absolute inset-0 bg-dot-pattern opacity-10 pointer-events-none"></div>
+      <div class="max-w-7xl mx-auto relative z-10 w-full">
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16 px-4 sm:px-0">
+          <h2 class="text-brand-accent text-xs sm:text-sm font-bold tracking-widest uppercase mb-2">Proof of Work</h2>
+          <h3 class="font-display text-3xl sm:text-4xl font-extrabold text-white mb-4">Results that speak.</h3>
+          <p class="text-sm sm:text-lg text-slate-300">Real numbers from brands we've actively managed and grown.</p>
+        </div>
+
+        <div id="results-slider" class="flex overflow-x-auto snap-x snap-mandatory gap-4 md:grid md:grid-cols-3 md:gap-6 pb-4 md:pb-0 hide-scrollbar px-4 sm:px-0 w-full">
+          <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 sm:p-8 flex flex-col w-[80vw] sm:w-[300px] md:w-auto flex-shrink-0 snap-center">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-full bg-brand-navy border border-white/20 text-white flex items-center justify-center text-sm font-bold shrink-0">P</div>
+              <div>
+                <div class="font-bold text-white text-sm">Pentagon Safety Equipment</div>
+                <div class="text-xs text-slate-400">B2B Industrial Catalog</div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3 mb-5">
+              <div class="bg-white/10 rounded-xl p-3 text-center">
+                <div class="text-2xl font-display font-extrabold text-white">+112%</div>
+                <div class="text-[10px] text-slate-400 font-bold uppercase tracking-wide mt-1">Organic Revenue</div>
+              </div>
+              <div class="bg-white/10 rounded-xl p-3 text-center">
+                <div class="text-2xl font-display font-extrabold text-brand-accent">-38%</div>
+                <div class="text-[10px] text-slate-400 font-bold uppercase tracking-wide mt-1">ACOS Reduction</div>
+              </div>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">"A game-changer for our B2B catalog. Our organic sales doubled within 90 days of the SEO overhaul."</p>
+          </div>
+
+          <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 sm:p-8 flex flex-col w-[80vw] sm:w-[300px] md:w-auto flex-shrink-0 snap-center">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-full bg-brand-blue/30 border border-white/20 text-white flex items-center justify-center text-sm font-bold shrink-0">D</div>
+              <div>
+                <div class="font-bold text-white text-sm">Datawize Technologies</div>
+                <div class="text-xs text-slate-400">Tech Accessories</div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3 mb-5">
+              <div class="bg-white/10 rounded-xl p-3 text-center">
+                <div class="text-2xl font-display font-extrabold text-white">4.2x</div>
+                <div class="text-[10px] text-slate-400 font-bold uppercase tracking-wide mt-1">ROAS Achieved</div>
+              </div>
+              <div class="bg-white/10 rounded-xl p-3 text-center">
+                <div class="text-2xl font-display font-extrabold text-brand-accent">-21%</div>
+                <div class="text-[10px] text-slate-400 font-bold uppercase tracking-wide mt-1">TACOS Drop</div>
+              </div>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">"They fixed our ACOS nightmare. Highly technical, transparent weekly reporting, and genuinely care about our margins."</p>
+          </div>
+
+          <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-6 sm:p-8 flex flex-col w-[80vw] sm:w-[300px] md:w-auto flex-shrink-0 snap-center">
+            <div class="flex items-center gap-3 mb-5">
+              <div class="w-10 h-10 rounded-full bg-green-900/50 border border-white/20 text-white flex items-center justify-center text-sm font-bold shrink-0">N</div>
+              <div>
+                <div class="font-bold text-white text-sm">NanoHope</div>
+                <div class="text-xs text-slate-400">Health & Wellness</div>
+              </div>
+            </div>
+            <div class="grid grid-cols-2 gap-3 mb-5">
+              <div class="bg-white/10 rounded-xl p-3 text-center">
+                <div class="text-2xl font-display font-extrabold text-white">+89%</div>
+                <div class="text-[10px] text-slate-400 font-bold uppercase tracking-wide mt-1">Units Sold YoY</div>
+              </div>
+              <div class="bg-white/10 rounded-xl p-3 text-center">
+                <div class="text-2xl font-display font-extrabold text-brand-accent">24%</div>
+                <div class="text-[10px] text-slate-400 font-bold uppercase tracking-wide mt-1">Conversion Rate</div>
+              </div>
+            </div>
+            <p class="text-sm text-slate-300 leading-relaxed">"The A+ content and listing rebuild drove a huge jump in conversion. Our storefront finally looks premium."</p>
+          </div>
+        </div>
+
+        <div class="flex justify-center items-center gap-4 mt-6 md:hidden">
+          <button id="res-prev" class="w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors" aria-label="Previous">
+            <i data-lucide="chevron-left" class="w-5 h-5"></i>
+          </button>
+          <button id="res-next" class="w-10 h-10 rounded-full bg-white/10 border border-white/20 flex items-center justify-center text-white hover:bg-white/20 transition-colors" aria-label="Next">
+            <i data-lucide="chevron-right" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Pricing -->
+    <section id="pricing" class="py-14 sm:py-24 px-4 sm:px-6 bg-white w-full">
+      <div class="max-w-6xl mx-auto w-full">
+        <div class="text-center max-w-3xl mx-auto mb-10 sm:mb-16">
+          <h2 class="text-brand-blue text-xs sm:text-sm font-bold tracking-widest uppercase mb-2">Pricing</h2>
+          <h3 class="font-display text-3xl sm:text-4xl font-extrabold text-brand-navy mb-4">Aligned incentives, not flat fees.</h3>
+          <p class="text-sm sm:text-lg text-slate-600">Every brand is different. We evaluate your catalog's complexity and upside potential to create a customized, hybrid pricing model that aligns our goals with yours.</p>
+        </div>
+
+        <div class="grid md:grid-cols-2 gap-6 sm:gap-8 mb-10 sm:mb-12">
+          <!-- Base Retainer -->
+          <div class="bg-brand-gray rounded-2xl p-6 sm:p-10 border border-brand-border">
+            <div class="w-10 h-10 bg-brand-blueLight text-brand-blue rounded-xl flex items-center justify-center mb-5">
+              <i data-lucide="anchor" class="w-5 h-5"></i>
+            </div>
+            <h4 class="font-display text-xl sm:text-2xl font-extrabold text-brand-navy mb-3">Base Retainer</h4>
+            <p class="text-sm sm:text-base text-slate-600 mb-5 leading-relaxed">A fixed monthly fee that covers dedicated account management, guaranteed time allocation, weekly reporting, and all standard operational tasks.</p>
+            <ul class="space-y-2.5">
+              <li class="flex items-center gap-2.5 text-sm text-slate-700"><i data-lucide="check-circle" class="w-4 h-4 text-green-600 shrink-0"></i> Dedicated senior account manager</li>
+              <li class="flex items-center gap-2.5 text-sm text-slate-700"><i data-lucide="check-circle" class="w-4 h-4 text-green-600 shrink-0"></i> Weekly strategy calls</li>
+              <li class="flex items-center gap-2.5 text-sm text-slate-700"><i data-lucide="check-circle" class="w-4 h-4 text-green-600 shrink-0"></i> Real-time performance dashboard</li>
+              <li class="flex items-center gap-2.5 text-sm text-slate-700"><i data-lucide="check-circle" class="w-4 h-4 text-green-600 shrink-0"></i> Unlimited case management</li>
+            </ul>
+          </div>
+
+          <!-- Performance Incentive -->
+          <div class="bg-brand-navy rounded-2xl p-6 sm:p-10 relative overflow-hidden">
+            <div class="absolute top-0 right-0 w-48 h-48 bg-brand-blue/20 rounded-full blur-3xl pointer-events-none"></div>
+            <div class="w-10 h-10 bg-white/10 text-brand-accent rounded-xl flex items-center justify-center mb-5 relative z-10">
+              <i data-lucide="trending-up" class="w-5 h-5"></i>
+            </div>
+            <h4 class="font-display text-xl sm:text-2xl font-extrabold text-white mb-3 relative z-10">Performance Incentive</h4>
+            <p class="text-sm sm:text-base text-slate-300 mb-5 leading-relaxed relative z-10">The remainder of our compensation is performance-based. We take a small percentage of top-line growth or profitability improvements that we directly generate.</p>
+            <ul class="space-y-2.5 relative z-10">
+              <li class="flex items-center gap-2.5 text-sm text-slate-300"><i data-lucide="check-circle" class="w-4 h-4 text-brand-accent shrink-0"></i> Only pay for measurable results</li>
+              <li class="flex items-center gap-2.5 text-sm text-slate-300"><i data-lucide="check-circle" class="w-4 h-4 text-brand-accent shrink-0"></i> Fully transparent attribution</li>
+              <li class="flex items-center gap-2.5 text-sm text-slate-300"><i data-lucide="check-circle" class="w-4 h-4 text-brand-accent shrink-0"></i> Aligned incentives — we win when you win</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="text-center">
+          <p class="text-slate-500 text-sm mb-5">Exact figures are determined after a free audit of your account.</p>
+          <a href="#contact" class="inline-flex items-center gap-2 px-8 py-4 bg-brand-accent text-white font-bold rounded-md hover:bg-brand-accentHover transition-colors shadow-lg text-base">
+            Get a Custom Quote <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Form -->
+    <section id="contact" class="py-14 sm:py-24 px-4 sm:px-6 bg-brand-navy text-white relative border-t border-brand-navyLight overflow-hidden w-full">
       <div class="absolute top-0 right-0 w-full sm:w-1/2 h-full bg-brand-blue/5 rounded-bl-full pointer-events-none"></div>
-      
+
       <div class="max-w-6xl mx-auto relative z-10 w-full">
-        <div class="grid lg:grid-cols-5 gap-0 bg-white/5 backdrop-blur-md rounded-3xl border border-white/10 overflow-hidden shadow-2xl w-full">
-          
-          <!-- Left Content -->
-          <div class="lg:col-span-2 p-8 sm:p-10 md:p-14 border-b lg:border-b-0 lg:border-r border-white/10 flex flex-col justify-between w-full">
+        <div class="grid lg:grid-cols-5 gap-0 bg-white/5 backdrop-blur-md rounded-2xl border border-white/10 overflow-hidden shadow-2xl w-full">
+
+          <!-- Left Info -->
+          <div class="lg:col-span-2 p-6 sm:p-10 md:p-14 border-b lg:border-b-0 lg:border-r border-white/10 flex flex-col justify-between">
             <div>
-              <h2 class="font-display text-3xl sm:text-4xl font-extrabold text-white mb-4 sm:mb-6">Request an Audit</h2>
-              <p class="text-sm sm:text-base text-slate-300 mb-8 sm:mb-10 leading-relaxed">
-                Provide some basic information about your Amazon presence. We'll conduct a preliminary review and schedule a 30-minute discovery call to discuss actionable insights.
+              <h2 class="font-display text-2xl sm:text-4xl font-extrabold text-white mb-4">Request an Audit</h2>
+              <p class="text-sm sm:text-base text-slate-300 mb-8 leading-relaxed">
+                We'll conduct a preliminary review of your Amazon presence and schedule a 30-minute discovery call to discuss actionable insights — no obligation.
               </p>
-              
-              <div class="space-y-6 sm:space-y-8">
+              <div class="space-y-6">
                 <div class="flex items-start gap-4">
-                  <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-white/10 flex items-center justify-center text-brand-accent shrink-0">
-                    <i data-lucide="video" class="w-4 h-4 sm:w-5 sm:h-5"></i>
-                  </div>
+                  <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-brand-accent shrink-0"><i data-lucide="video" class="w-4 h-4"></i></div>
                   <div>
-                    <div class="text-xs sm:text-sm font-bold text-white mb-1">Face-to-Face Strategy</div>
-                    <div class="text-xs sm:text-sm text-slate-400">All discovery calls are held via Google Meet or Zoom.</div>
+                    <div class="text-sm font-bold text-white mb-0.5">Face-to-Face Strategy</div>
+                    <div class="text-xs text-slate-400">All discovery calls held via Google Meet or Zoom.</div>
                   </div>
                 </div>
                 <div class="flex items-start gap-4">
-                  <div class="w-8 h-8 sm:w-10 sm:h-10 rounded-lg bg-white/10 flex items-center justify-center text-brand-accent shrink-0">
-                    <i data-lucide="file-search" class="w-4 h-4 sm:w-5 sm:h-5"></i>
-                  </div>
+                  <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-brand-accent shrink-0"><i data-lucide="shield-check" class="w-4 h-4"></i></div>
                   <div>
-                    <div class="text-xs sm:text-sm font-bold text-white mb-1">No Obligation</div>
-                    <div class="text-xs sm:text-sm text-slate-400">If we aren't the right fit, we will tell you honestly.</div>
+                    <div class="text-sm font-bold text-white mb-0.5">No Obligation</div>
+                    <div class="text-xs text-slate-400">If we aren't the right fit, we'll tell you honestly.</div>
+                  </div>
+                </div>
+                <div class="flex items-start gap-4">
+                  <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center text-brand-accent shrink-0"><i data-lucide="building-2" class="w-4 h-4"></i></div>
+                  <div>
+                    <div class="text-sm font-bold text-white mb-0.5">Ontario-Registered Business</div>
+                    <div class="text-xs text-slate-400">Operated by Hyacinth Advising, Toronto, ON, Canada.</div>
                   </div>
                 </div>
               </div>
             </div>
-
-            <div class="mt-10 sm:mt-12">
-              <div class="text-xs sm:text-sm text-slate-400 mb-2 font-medium">Direct Inquiries:</div>
-              <a href="mailto:hello@esellerai.com" class="text-base sm:text-lg text-white font-bold hover:text-brand-accent transition-colors flex items-center gap-2 break-all">
-                <i data-lucide="mail" class="w-4 h-4 sm:w-5 sm:h-5 shrink-0"></i> hello@esellerai.com
+            <div class="mt-10">
+              <div class="text-xs text-slate-400 mb-1 font-medium">Direct Inquiries:</div>
+              <a href="mailto:hello@esellerai.com" class="text-base text-white font-bold hover:text-brand-accent transition-colors flex items-center gap-2">
+                <i data-lucide="mail" class="w-4 h-4 shrink-0"></i> hello@esellerai.com
               </a>
             </div>
           </div>
 
-          <!-- Right Form Container -->
-          <div class="lg:col-span-3 p-8 sm:p-10 md:p-14 bg-white text-slate-800 w-full">
-            <h3 class="text-xl sm:text-2xl font-display font-bold text-brand-navy mb-6 sm:mb-8">Tell us about your brand</h3>
-            <form action="mailto:hello@esellerai.com" method="POST" enctype="text/plain" class="space-y-4 sm:space-y-6">
-              <div class="grid md:grid-cols-2 gap-4 sm:gap-6">
+          <!-- Right Form -->
+          <div class="lg:col-span-3 p-6 sm:p-10 md:p-14 bg-white text-slate-800 w-full">
+            <h3 class="text-xl sm:text-2xl font-display font-bold text-brand-navy mb-6">Tell us about your brand</h3>
+
+            <!-- Success State -->
+            <div id="form-success" class="form-success flex-col items-center justify-center text-center py-12 h-full gap-4">
+              <div class="w-16 h-16 rounded-full bg-green-100 flex items-center justify-center mb-2">
+                <i data-lucide="check-circle" class="w-8 h-8 text-green-600"></i>
+              </div>
+              <h4 class="font-display text-xl font-bold text-brand-navy">Request Submitted!</h4>
+              <p class="text-slate-500 text-sm max-w-xs">We've received your message and will be in touch within 1 business day.</p>
+            </div>
+
+            <!-- Form (Web3Forms — no backend required, sends to hello@esellerai.com) -->
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="space-y-4">
+              <!-- IMPORTANT: Replace YOUR_ACCESS_KEY with your key from web3forms.com (free) -->
+              <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+              <input type="hidden" name="subject" value="New Audit Request — esellerai.com">
+              <input type="hidden" name="redirect" value="false">
+              <input type="hidden" name="from_name" value="esellerai Website">
+              <input type="checkbox" name="botcheck" style="display:none">
+
+              <div class="grid sm:grid-cols-2 gap-4">
                 <div>
-                  <label class="block text-[10px] sm:text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5 sm:mb-2">First Name *</label>
-                  <input type="text" placeholder="John" class="w-full bg-white border border-slate-300 rounded-md px-3 sm:px-4 py-2.5 sm:py-3 text-sm sm:text-base text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all" required>
+                  <label for="first_name" class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">First Name *</label>
+                  <input id="first_name" type="text" name="first_name" placeholder="John" class="w-full bg-white border border-slate-300 rounded-md px-4 py-3 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all" required>
                 </div>
                 <div>
-                  <label class="block text-[10px] sm:text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5 sm:mb-2">Last Name *</label>
-                  <input type="text" placeholder="Doe" class="w-full bg-white border border-slate-300 rounded-md px-3 sm:px-4 py-2.5 sm:py-3 text-sm sm:text-base text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all" required>
+                  <label for="last_name" class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Last Name *</label>
+                  <input id="last_name" type="text" name="last_name" placeholder="Doe" class="w-full bg-white border border-slate-300 rounded-md px-4 py-3 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all" required>
                 </div>
               </div>
-              
+
               <div>
-                <label class="block text-[10px] sm:text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5 sm:mb-2">Work Email *</label>
-                <input type="email" placeholder="john@yourbrand.com" class="w-full bg-white border border-slate-300 rounded-md px-3 sm:px-4 py-2.5 sm:py-3 text-sm sm:text-base text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all" required>
+                <label for="email" class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Work Email *</label>
+                <input id="email" type="email" name="email" placeholder="john@yourbrand.com" class="w-full bg-white border border-slate-300 rounded-md px-4 py-3 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all" required>
               </div>
 
               <div>
-                <label class="block text-[10px] sm:text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5 sm:mb-2">Amazon Storefront or Website URL</label>
-                <input type="url" placeholder="https://amazon.com/yourbrand" class="w-full bg-white border border-slate-300 rounded-md px-3 sm:px-4 py-2.5 sm:py-3 text-sm sm:text-base text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all">
+                <label for="storefront_url" class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">Amazon Storefront or Website URL</label>
+                <input id="storefront_url" type="url" name="storefront_url" placeholder="https://amazon.com/stores/yourbrand" class="w-full bg-white border border-slate-300 rounded-md px-4 py-3 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all">
               </div>
 
               <div>
-                <label class="block text-[10px] sm:text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5 sm:mb-2">What is your primary challenge? *</label>
-                <textarea rows="3" placeholder="e.g., Launching a new product line, fixing high ACOS, or seeking full account management..." class="w-full bg-white border border-slate-300 rounded-md px-3 sm:px-4 py-2.5 sm:py-3 text-sm sm:text-base text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all resize-none" required></textarea>
+                <label for="challenge" class="block text-xs font-bold text-slate-500 uppercase tracking-wider mb-1.5">What is your primary challenge? *</label>
+                <textarea id="challenge" name="challenge" rows="3" placeholder="e.g., Launching a new product line, fixing high ACOS, or seeking full account management..." class="w-full bg-white border border-slate-300 rounded-md px-4 py-3 text-sm text-slate-800 placeholder:text-slate-400 focus:outline-none focus:border-brand-blue focus:ring-1 focus:ring-brand-blue transition-all resize-none" required></textarea>
               </div>
 
-              <button type="submit" class="w-full py-3 sm:py-4 mt-2 rounded-md bg-brand-blue text-white font-bold text-base sm:text-lg hover:bg-blue-700 transition-all duration-300 flex items-center justify-center gap-2 shadow-md hover:shadow-lg">
-                Submit Request <i data-lucide="arrow-right" class="w-4 h-4 sm:w-5 sm:h-5"></i>
+              <div id="form-error" class="hidden text-sm text-red-600 bg-red-50 border border-red-200 rounded-md px-4 py-3"></div>
+
+              <button type="submit" id="submit-btn" class="w-full py-4 mt-1 rounded-md bg-brand-blue text-white font-bold text-base hover:bg-blue-700 transition-all duration-300 flex items-center justify-center gap-2 shadow-md hover:shadow-lg">
+                <span id="submit-text">Submit Request</span>
+                <i data-lucide="arrow-right" class="w-5 h-5" id="submit-icon"></i>
+                <svg id="submit-spinner" class="hidden animate-spin w-5 h-5" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4" stroke-dasharray="30" stroke-dashoffset="10"/></svg>
               </button>
             </form>
           </div>
@@ -837,34 +894,38 @@
     </section>
   </main>
 
-  <!-- Deep Corporate Footer -->
-  <footer class="bg-brand-navy pt-16 sm:pt-20 pb-8 sm:pb-10 px-6 border-t border-white/10 text-slate-300 w-full">
+  <!-- Footer -->
+  <footer class="bg-brand-navy pt-14 sm:pt-20 pb-8 px-4 sm:px-6 border-t border-white/10 text-slate-300 w-full">
     <div class="max-w-7xl mx-auto w-full">
-      <div class="grid grid-cols-1 lg:grid-cols-5 gap-10 sm:gap-12 mb-12 sm:mb-16">
-        
+      <div class="grid grid-cols-1 lg:grid-cols-5 gap-10 mb-12">
+
         <!-- Brand Col -->
-        <div class="lg:col-span-2 w-full">
+        <div class="lg:col-span-2">
           <div class="flex items-center gap-2 sm:gap-3 mb-1 text-white">
-            <svg viewBox="0 0 32 32" fill="none" class="w-6 h-6 sm:w-8 sm:h-8 text-brand-blue">
+            <!-- Footer logo (same new mark) -->
+            <svg viewBox="0 0 32 32" fill="none" class="w-6 h-6 sm:w-8 sm:h-8 text-brand-blue" aria-hidden="true">
               <path d="M16 2L2 9L16 16L30 9L16 2Z" fill="currentColor" fill-opacity="0.2" stroke="currentColor" stroke-width="2.5" stroke-linejoin="round"/>
               <path d="M2 23L16 30L30 23" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
               <path d="M2 16L16 23L30 16" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="16" cy="9" r="3.5" fill="var(--brand-accent)"/>
+              <circle cx="16" cy="9" r="3.5" fill="#F59E0B"/>
             </svg>
             <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight">esellerai</span>
           </div>
-          <div class="text-[8px] sm:text-[10px] text-brand-accent font-bold tracking-[0.2em] uppercase mb-4 sm:mb-6 pl-8 sm:pl-11">A Hyacinth Advising Company</div>
-          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-6 max-w-sm">
+          <div class="text-[9px] text-brand-accent font-bold tracking-[0.2em] uppercase mb-4 pl-10 sm:pl-11">A Hyacinth Advising Company</div>
+          <p class="text-xs sm:text-sm text-slate-400 leading-relaxed mb-4 max-w-sm">
             Specialized Amazon consulting and account management for niche brands that demand expert execution and transparent strategy.
+          </p>
+          <p class="text-xs text-slate-500">
+            Operated by <span class="text-slate-400 font-semibold">Hyacinth Advising</span><br>
+            Registered business · Toronto, Ontario, Canada
           </p>
         </div>
 
-        <!-- Condensed Mobile Links Grid -->
-        <div class="lg:col-span-3 grid grid-cols-2 sm:grid-cols-3 gap-8 sm:gap-10 w-full">
-          <!-- Links Col 1 -->
-          <div class="w-full">
-            <h4 class="text-white font-bold mb-4 sm:mb-6 text-sm sm:text-base">Services</h4>
-            <ul class="space-y-3 sm:space-y-4 text-xs sm:text-sm">
+        <!-- Links Grid -->
+        <div class="lg:col-span-3 grid grid-cols-2 sm:grid-cols-3 gap-8">
+          <div>
+            <h4 class="text-white font-bold mb-5 text-sm">Services</h4>
+            <ul class="space-y-3 text-sm">
               <li><a href="#services" class="hover:text-white transition-colors">Account Management</a></li>
               <li><a href="#services" class="hover:text-white transition-colors">Amazon PPC</a></li>
               <li><a href="#services" class="hover:text-white transition-colors">Listing SEO</a></li>
@@ -872,141 +933,189 @@
               <li><a href="#services" class="hover:text-white transition-colors">Setup & Launch</a></li>
             </ul>
           </div>
-
-          <!-- Links Col 2 -->
-          <div class="w-full">
-            <h4 class="text-white font-bold mb-4 sm:mb-6 text-sm sm:text-base">Company</h4>
-            <ul class="space-y-3 sm:space-y-4 text-xs sm:text-sm">
+          <div>
+            <h4 class="text-white font-bold mb-5 text-sm">Company</h4>
+            <ul class="space-y-3 text-sm">
               <li><a href="#why-us" class="hover:text-white transition-colors">Why esellerai</a></li>
               <li><a href="#results" class="hover:text-white transition-colors">Case Studies</a></li>
               <li><a href="#pricing" class="hover:text-white transition-colors">Pricing Structure</a></li>
               <li><a href="#contact" class="hover:text-white transition-colors">Contact Us</a></li>
             </ul>
           </div>
-
-          <!-- Contact Col (Spans 2 cols on mobile to give email room) -->
-          <div class="w-full col-span-2 sm:col-span-1">
-            <h4 class="text-white font-bold mb-4 sm:mb-6 text-sm sm:text-base">Get in Touch</h4>
-            <ul class="space-y-3 sm:space-y-4 text-xs sm:text-sm">
+          <div class="col-span-2 sm:col-span-1">
+            <h4 class="text-white font-bold mb-5 text-sm">Get in Touch</h4>
+            <ul class="space-y-3 text-sm">
               <li class="flex items-start gap-3">
-                <i data-lucide="map-pin" class="w-4 h-4 sm:w-5 sm:h-5 text-brand-blue shrink-0 mt-0.5"></i>
+                <i data-lucide="map-pin" class="w-4 h-4 text-brand-blue shrink-0 mt-0.5"></i>
                 <span>Toronto, Ontario<br>Canada</span>
               </li>
               <li class="flex items-start gap-3">
-                <i data-lucide="mail" class="w-4 h-4 sm:w-5 sm:h-5 text-brand-blue shrink-0 mt-0.5"></i>
-                <a href="mailto:hello@esellerai.com" class="hover:text-white transition-colors break-all">hello@esellerai.com</a>
+                <i data-lucide="mail" class="w-4 h-4 text-brand-blue shrink-0 mt-0.5"></i>
+                <a href="mailto:hello@esellerai.com" class="hover:text-white transition-colors">hello@esellerai.com</a>
               </li>
             </ul>
           </div>
         </div>
-
       </div>
-      
-      <div class="border-t border-white/10 pt-6 sm:pt-8 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] sm:text-xs text-slate-500 w-full">
-        <p>&copy; 2026 esellerai. All rights reserved.</p>
-        <div class="flex gap-4 sm:gap-6">
-          <a href="javascript:void(0)" class="hover:text-white transition-colors cursor-default">Privacy Policy</a>
-          <a href="javascript:void(0)" class="hover:text-white transition-colors cursor-default">Terms of Service</a>
-        </div>
+
+      <div class="border-t border-white/10 pt-6 flex flex-col md:flex-row justify-between items-center gap-3 text-xs text-slate-500">
+        <p>&copy; 2026 Hyacinth Advising o/a esellerai. All rights reserved.</p>
+        <p class="text-slate-600">esellerai.com</p>
       </div>
     </div>
   </footer>
 
-  <!-- Initialize Scripts -->
+  <!-- Mobile Sticky CTA Bar -->
+  <div class="mobile-cta-bar" aria-hidden="true">
+    <a href="mailto:hello@esellerai.com" class="flex-1 py-3 rounded-xl border border-white/20 text-white text-sm font-bold text-center flex items-center justify-center gap-2">
+      <i data-lucide="mail" class="w-4 h-4"></i> Email
+    </a>
+    <a href="#contact" class="flex-1 py-3 rounded-xl bg-brand-accent text-white text-sm font-bold text-center flex items-center justify-center gap-2 hover:bg-brand-accentHover transition-colors">
+      <i data-lucide="calendar" class="w-4 h-4"></i> Book Free Audit
+    </a>
+  </div>
+
+  <!-- Scripts -->
   <script>
-    // Initialize Icons
     lucide.createIcons();
 
-    // Mobile Menu Logic
-    const btn = document.getElementById('mobile-menu-btn');
-    const menu = document.getElementById('mobile-menu');
-    const nav = document.getElementById('main-nav');
+    // Mobile Menu Toggle
+    const menuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    let menuOpen = false;
 
-    btn.addEventListener('click', () => {
-      menu.classList.toggle('hidden');
-      menu.classList.toggle('flex');
-      
-      // Change icon
-      if (menu.classList.contains('hidden')) {
-        btn.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
+    menuBtn.addEventListener('click', () => {
+      menuOpen = !menuOpen;
+      if (menuOpen) {
+        mobileMenu.classList.remove('hidden');
+        mobileMenu.classList.add('flex');
+        menuBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>';
+        menuBtn.setAttribute('aria-expanded', 'true');
       } else {
-        btn.innerHTML = '<i data-lucide="x" class="w-6 h-6"></i>';
+        mobileMenu.classList.add('hidden');
+        mobileMenu.classList.remove('flex');
+        menuBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>';
+        menuBtn.setAttribute('aria-expanded', 'false');
       }
-      lucide.createIcons();
     });
 
-    // Close mobile menu on link click and smoothly scroll
-    menu.querySelectorAll('a').forEach(link => {
+    mobileMenu.querySelectorAll('a').forEach(link => {
       link.addEventListener('click', (e) => {
         const href = link.getAttribute('href');
-        
-        // Only override if it's an anchor link to a section
         if (href && href.startsWith('#')) {
-          e.preventDefault(); // Prevent the sudden glitchy jump/refresh
-          
-          // Hide menu
-          menu.classList.add('hidden');
-          menu.classList.remove('flex');
-          btn.innerHTML = '<i data-lucide="menu" class="w-6 h-6"></i>';
-          lucide.createIcons();
-          
-          // Smooth scroll to target, accounting for sticky header height
+          e.preventDefault();
+          mobileMenu.classList.add('hidden');
+          mobileMenu.classList.remove('flex');
+          menuOpen = false;
+          menuBtn.innerHTML = '<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="18" x2="21" y2="18"/></svg>';
+          menuBtn.setAttribute('aria-expanded', 'false');
           const targetId = href.substring(1);
           if (targetId === 'top') {
             window.scrollTo({ top: 0, behavior: 'smooth' });
           } else {
-            const targetElement = document.getElementById(targetId);
-            if (targetElement) {
-              const headerOffset = 80; // Height of the sticky nav
-              const elementPosition = targetElement.getBoundingClientRect().top;
-              const offsetPosition = elementPosition + window.pageYOffset - headerOffset;
-              
-              window.scrollTo({
-                top: offsetPosition,
-                behavior: 'smooth'
-              });
+            const el = document.getElementById(targetId);
+            if (el) {
+              const offset = el.getBoundingClientRect().top + window.pageYOffset - 80;
+              window.scrollTo({ top: offset, behavior: 'smooth' });
             }
           }
         }
       });
     });
 
-    // Sticky Header Styling on Scroll
-    window.addEventListener('scroll', () => {
-      if (window.scrollY > 20) {
-        nav.classList.add('shadow-md');
-      } else {
-        nav.classList.remove('shadow-md');
+    // Carousel helper
+    function setupCarousel(sliderId, prevId, nextId, dotsId) {
+      const slider = document.getElementById(sliderId);
+      const prev = document.getElementById(prevId);
+      const next = document.getElementById(nextId);
+      const dotsContainer = dotsId ? document.getElementById(dotsId) : null;
+      if (!slider || !prev || !next) return;
+
+      const getSlides = () => Array.from(slider.children);
+      const getSlideWidth = () => slider.children[0]?.offsetWidth + 16 || 0;
+
+      // Build dots
+      if (dotsContainer) {
+        getSlides().forEach((_, i) => {
+          const dot = document.createElement('button');
+          dot.className = i === 0
+            ? 'w-2.5 h-2.5 rounded-full bg-brand-navy transition-all'
+            : 'w-2 h-2 rounded-full bg-slate-300 transition-all';
+          dot.setAttribute('aria-label', `Slide ${i+1}`);
+          dot.addEventListener('click', () => {
+            slider.scrollTo({ left: i * getSlideWidth(), behavior: 'smooth' });
+          });
+          dotsContainer.appendChild(dot);
+        });
       }
-    });
 
-    // Mobile Carousel Navigation Logic (Capabilities)
-    const capSlider = document.getElementById('cap-slider');
-    const capPrev = document.getElementById('cap-prev');
-    const capNext = document.getElementById('cap-next');
+      function updateDots() {
+        if (!dotsContainer) return;
+        const idx = Math.round(slider.scrollLeft / getSlideWidth());
+        Array.from(dotsContainer.children).forEach((dot, i) => {
+          dot.className = i === idx
+            ? 'w-2.5 h-2.5 rounded-full bg-brand-navy transition-all'
+            : 'w-2 h-2 rounded-full bg-slate-300 transition-all';
+        });
+      }
 
-    if (capPrev && capNext && capSlider) {
-      capNext.addEventListener('click', () => {
-        capSlider.scrollBy({ left: window.innerWidth, behavior: 'smooth' });
+      prev.addEventListener('click', () => {
+        slider.scrollBy({ left: -getSlideWidth(), behavior: 'smooth' });
       });
-      capPrev.addEventListener('click', () => {
-        capSlider.scrollBy({ left: -window.innerWidth, behavior: 'smooth' });
+      next.addEventListener('click', () => {
+        slider.scrollBy({ left: getSlideWidth(), behavior: 'smooth' });
+      });
+      slider.addEventListener('scroll', updateDots, { passive: true });
+    }
+
+    setupCarousel('cap-slider', 'cap-prev', 'cap-next', 'cap-dots');
+    setupCarousel('results-slider', 'res-prev', 'res-next', null);
+
+    // Web3Forms submission
+    const form = document.getElementById('contact-form');
+    const successDiv = document.getElementById('form-success');
+    const errorDiv = document.getElementById('form-error');
+    const submitBtn = document.getElementById('submit-btn');
+    const submitText = document.getElementById('submit-text');
+    const submitIcon = document.getElementById('submit-icon');
+    const submitSpinner = document.getElementById('submit-spinner');
+
+    if (form) {
+      form.addEventListener('submit', async (e) => {
+        e.preventDefault();
+        submitText.textContent = 'Sending...';
+        submitIcon.classList.add('hidden');
+        submitSpinner.classList.remove('hidden');
+        submitBtn.disabled = true;
+        errorDiv.classList.add('hidden');
+
+        try {
+          const data = new FormData(form);
+          const res = await fetch('https://api.web3forms.com/submit', {
+            method: 'POST',
+            body: data
+          });
+          const json = await res.json();
+          if (json.success) {
+            form.classList.add('hidden');
+            successDiv.classList.add('active');
+            lucide.createIcons();
+          } else {
+            throw new Error(json.message || 'Submission failed.');
+          }
+        } catch (err) {
+          errorDiv.textContent = 'Something went wrong. Please email us directly at hello@esellerai.com';
+          errorDiv.classList.remove('hidden');
+          submitText.textContent = 'Submit Request';
+          submitIcon.classList.remove('hidden');
+          submitSpinner.classList.add('hidden');
+          submitBtn.disabled = false;
+        }
       });
     }
 
-    // Mobile Carousel Navigation Logic (Case Studies)
-    const casesSlider = document.getElementById('cases-slider');
-    const casesPrev = document.getElementById('cases-prev');
-    const casesNext = document.getElementById('cases-next');
-
-    if (casesPrev && casesNext && casesSlider) {
-      casesNext.addEventListener('click', () => {
-        casesSlider.scrollBy({ left: window.innerWidth, behavior: 'smooth' });
-      });
-      casesPrev.addEventListener('click', () => {
-        casesSlider.scrollBy({ left: -window.innerWidth, behavior: 'smooth' });
-      });
-    }
+    // Re-init icons after dynamic HTML changes
+    lucide.createIcons();
   </script>
 </body>
 </html>

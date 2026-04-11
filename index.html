@@ -604,50 +604,69 @@
           <p class="text-sm sm:text-lg text-slate-600">Most Amazon agencies are volume shops. We aren't. Here's what actually sets us apart.</p>
         </div>
 
-        <div class="overflow-x-auto -mx-4 px-4 sm:mx-0 sm:px-0">
-          <table class="w-full min-w-[600px] text-sm border-collapse">
-            <thead>
-              <tr>
-                <th class="text-left py-3 pr-4 font-bold text-slate-500 uppercase tracking-wider text-xs w-1/3">Feature</th>
-                <th class="py-3 px-4 font-bold text-slate-500 uppercase tracking-wider text-xs text-center w-1/3">Typical Agency</th>
-                <th class="py-3 px-4 font-display font-extrabold text-brand-navy uppercase tracking-wider text-xs text-center w-1/3 bg-brand-blueLight rounded-t-xl">esellerai</th>
-              </tr>
-            </thead>
-            <tbody class="divide-y divide-brand-border">
-              <tr>
-                <td class="py-3.5 pr-4 font-semibold text-slate-700">Client roster size</td>
-                <td class="py-3.5 px-4 text-center text-slate-500">50–200+ clients</td>
-                <td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50">Capped for quality</td>
-              </tr>
-              <tr>
-                <td class="py-3.5 pr-4 font-semibold text-slate-700">Account manager</td>
-                <td class="py-3.5 px-4 text-center text-slate-500">Junior-level</td>
-                <td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50">Senior-only execution</td>
-              </tr>
-              <tr>
-                <td class="py-3.5 pr-4 font-semibold text-slate-700">Reporting cadence</td>
-                <td class="py-3.5 px-4 text-center text-slate-500">Monthly PDF</td>
-                <td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50">Weekly live dashboard</td>
-              </tr>
-              <tr>
-                <td class="py-3.5 pr-4 font-semibold text-slate-700">Pricing model</td>
-                <td class="py-3.5 px-4 text-center text-slate-500">Flat retainer</td>
-                <td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50">Hybrid + performance</td>
-              </tr>
-              <tr>
-                <td class="py-3.5 pr-4 font-semibold text-slate-700">AI integration</td>
-                <td class="py-3.5 px-4 text-center text-slate-500"><i data-lucide="x" class="w-4 h-4 text-red-400 inline"></i></td>
-                <td class="py-3.5 px-4 text-center bg-brand-blueLight/50"><i data-lucide="check" class="w-4 h-4 text-green-600 inline font-bold"></i></td>
-              </tr>
-              <tr>
-                <td class="py-3.5 pr-4 font-semibold text-slate-700">Niche brand focus</td>
-                <td class="py-3.5 px-4 text-center text-slate-500"><i data-lucide="x" class="w-4 h-4 text-red-400 inline"></i></td>
-                <td class="py-3.5 px-4 text-center bg-brand-blueLight/50 rounded-b-xl"><i data-lucide="check" class="w-4 h-4 text-green-600 inline font-bold"></i></td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
-      </div>
+        <!-- Desktop table -->
+<div class="hidden sm:block overflow-x-auto">
+  <table class="w-full min-w-[600px] text-sm border-collapse">
+    <thead>
+      <tr>
+        <th class="text-left py-3 pr-4 font-bold text-slate-500 uppercase tracking-wider text-xs w-1/3">Feature</th>
+        <th class="py-3 px-4 font-bold text-slate-500 uppercase tracking-wider text-xs text-center w-1/3">Typical Agency</th>
+        <th class="py-3 px-4 font-display font-extrabold text-brand-navy uppercase tracking-wider text-xs text-center w-1/3 bg-brand-blueLight rounded-t-xl">esellerai</th>
+      </tr>
+    </thead>
+    <tbody class="divide-y divide-brand-border">
+      <tr><td class="py-3.5 pr-4 font-semibold text-slate-700">Client roster size</td><td class="py-3.5 px-4 text-center text-slate-500">50–200+ clients</td><td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50">Capped for quality</td></tr>
+      <tr><td class="py-3.5 pr-4 font-semibold text-slate-700">Account manager</td><td class="py-3.5 px-4 text-center text-slate-500">Junior-level</td><td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50">Senior-only execution</td></tr>
+      <tr><td class="py-3.5 pr-4 font-semibold text-slate-700">Reporting cadence</td><td class="py-3.5 px-4 text-center text-slate-500">Monthly PDF</td><td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50">Weekly live dashboard</td></tr>
+      <tr><td class="py-3.5 pr-4 font-semibold text-slate-700">Pricing model</td><td class="py-3.5 px-4 text-center text-slate-500">Flat retainer</td><td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50">Hybrid + performance</td></tr>
+      <tr><td class="py-3.5 pr-4 font-semibold text-slate-700">AI integration</td><td class="py-3.5 px-4 text-center text-slate-500"><i data-lucide="x" class="w-4 h-4 text-red-400 inline"></i></td><td class="py-3.5 px-4 text-center font-bold text-brand-navy bg-brand-blueLight/50"><i data-lucide="check" class="w-4 h-4 text-brand-blue inline"></i></td></tr>
+    </tbody>
+  </table>
+</div>
+
+<!-- Mobile stacked cards -->
+<div class="sm:hidden space-y-3">
+  <div class="grid grid-cols-2 gap-3 mb-1">
+    <div class="text-center text-xs font-bold text-slate-400 uppercase tracking-wider">Typical Agency</div>
+    <div class="text-center text-xs font-bold text-brand-blue uppercase tracking-wider">esellerai</div>
+  </div>
+  <div class="bg-white rounded-xl border border-brand-border overflow-hidden shadow-sm">
+    <div class="bg-slate-50 px-4 py-2 text-xs font-bold text-slate-600 uppercase tracking-wider border-b border-brand-border">Client Roster</div>
+    <div class="grid grid-cols-2 divide-x divide-brand-border">
+      <div class="p-3 text-center text-xs text-slate-500">50–200+ clients</div>
+      <div class="p-3 text-center text-xs font-semibold text-brand-navy bg-brand-blueLight/20">Capped for quality</div>
+    </div>
+  </div>
+  <div class="bg-white rounded-xl border border-brand-border overflow-hidden shadow-sm">
+    <div class="bg-slate-50 px-4 py-2 text-xs font-bold text-slate-600 uppercase tracking-wider border-b border-brand-border">Account Manager</div>
+    <div class="grid grid-cols-2 divide-x divide-brand-border">
+      <div class="p-3 text-center text-xs text-slate-500">Junior-level</div>
+      <div class="p-3 text-center text-xs font-semibold text-brand-navy bg-brand-blueLight/20">Senior-only</div>
+    </div>
+  </div>
+  <div class="bg-white rounded-xl border border-brand-border overflow-hidden shadow-sm">
+    <div class="bg-slate-50 px-4 py-2 text-xs font-bold text-slate-600 uppercase tracking-wider border-b border-brand-border">Reporting</div>
+    <div class="grid grid-cols-2 divide-x divide-brand-border">
+      <div class="p-3 text-center text-xs text-slate-500">Monthly PDF</div>
+      <div class="p-3 text-center text-xs font-semibold text-brand-navy bg-brand-blueLight/20">Weekly dashboard</div>
+    </div>
+  </div>
+  <div class="bg-white rounded-xl border border-brand-border overflow-hidden shadow-sm">
+    <div class="bg-slate-50 px-4 py-2 text-xs font-bold text-slate-600 uppercase tracking-wider border-b border-brand-border">Pricing Model</div>
+    <div class="grid grid-cols-2 divide-x divide-brand-border">
+      <div class="p-3 text-center text-xs text-slate-500">Flat retainer</div>
+      <div class="p-3 text-center text-xs font-semibold text-brand-navy bg-brand-blueLight/20">Hybrid + performance</div>
+    </div>
+  </div>
+  <div class="bg-white rounded-xl border border-brand-border overflow-hidden shadow-sm">
+    <div class="bg-slate-50 px-4 py-2 text-xs font-bold text-slate-600 uppercase tracking-wider border-b border-brand-border">AI Integration</div>
+    <div class="grid grid-cols-2 divide-x divide-brand-border">
+      <div class="p-3 text-center text-xs text-slate-500">✗ None</div>
+      <div class="p-3 text-center text-xs font-semibold text-brand-blue bg-brand-blueLight/20">✓ Built-in</div>
+    </div>
+  </div>
+</div>
+          
     </section>
 
     <!-- Results -->
